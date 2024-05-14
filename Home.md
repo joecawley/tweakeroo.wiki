@@ -5,6 +5,16 @@
 ****Tweakeroo is a client-side mod, which adds a variety of different "tweaks" to the game. \
 These can range from vanilla bug-fixes to quality-of-life changes.****
 
+***
+> [!NOTE]
+> As of version 0.8.0 and later, Tweakeroo also requires the [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) library mod.
+
+> [!CAUTION]
+> **This mod contains several features that may get you banned from multiplayer servers!**\
+> \
+> <sub>[Read more](https://github.com/AvrageJoe/tweakeroo/wiki/Home/_edit#warning)</sub>
+***
+
 ## Config Menu
 * Generic
 * Fixes
@@ -12,18 +22,9 @@ These can range from vanilla bug-fixes to quality-of-life changes.****
 * Hotkeys
 * Yeets
 
-***
-NOTE:
-As of version 0.8.0 and later, Tweakeroo also requires the [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) library mod
-***
-WARNING:
-**The mod contains several features that may get you banned on some servers!** \
-\
+## Multiplayer Warning
 There are many features that many server owners and admins consider "cheaty". Before using this mod on servers, ensure you know if it's allowed and/or which features are disallowed.
 
 Some features may be automatically flagged by several anti-cheat systems. Most notably these include many of the clicking and block placing related features (including hand restock). This is likely due to item use or selected slot change packets being sent faster than the vanilla client typically would. Flexible Block Placement and Accurate Block Placement features work by clicking on the target position's air block, which can also be flagged by anti-cheat systems.
-
-***
-
 
 <a href="https://discord.com/invite/2FgywHj"> <img src="https://i.imgur.com/0XvKswp.png" alt="drawing" width="400"/>![]()
