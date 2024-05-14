@@ -2,7 +2,7 @@
 ![](https://imgur.com/7WUyVrJ.png)
 \
 \
-****Tweakeroo is a client-side mod, which adds a variety of different "tweaks" to the game. \
+****Tweakeroo is a client-side mod which adds a variety of different "tweaks" to the game. \
 These can range from vanilla bug-fixes to quality-of-life changes.****
 
 ***
