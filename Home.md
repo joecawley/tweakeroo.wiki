@@ -1,7 +1,16 @@
 # Tweakaroo
-
+![](https://imgur.com/7WUyVrJ.png)
+\
+\
 ****Tweakeroo is a client-side mod, which adds a variety of different "tweaks" to the game. \
 These can range from vanilla bug-fixes to quality-of-life changes.****
+
+## Config Menu
+* Generic
+* Fixes
+* Tweaks
+* Hotkeys
+* Yeets
 
 ***
 ### NOTE:
@@ -17,4 +26,4 @@ Some features may be automatically flagged by several anti-cheat systems. Most n
 ***
 
 
-<a href="https://discord.com/invite/2FgywHj"> <img src="https://imgur.com/0XvKswp" alt="drawing" width="200"/>![]()
+<a href="https://discord.com/invite/2FgywHj"> <img src="https://i.imgur.com/0XvKswp.png" alt="drawing" width="400"/>![]()
