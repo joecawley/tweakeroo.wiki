@@ -13,10 +13,10 @@ These can range from vanilla bug-fixes to quality-of-life changes.****
 * Yeets
 
 ***
-### NOTE:
+NOTE:
 As of version 0.8.0 and later, Tweakeroo also requires the [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) library mod
 ***
-### WARNING:
+WARNING:
 **The mod contains several features that may get you banned on some servers!** \
 \
 There are many features that many server owners and admins consider "cheaty". Before using this mod on servers, ensure you know if it's allowed and/or which features are disallowed.
