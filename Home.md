@@ -11,7 +11,7 @@
 > [!CAUTION]
 > **This mod contains several features that may get you banned from multiplayer servers!**\
 > \
-> <sub>[Read more](https://github.com/AvrageJoe/tweakeroo/wiki/Home/_edit#warning)</sub>
+> <sub>[Read more](https://github.com/AvrageJoe/tweakeroo/wiki/Home/#warning)</sub>
 ***
 
 ## Config Menu
