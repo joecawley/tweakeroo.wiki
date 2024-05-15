@@ -14,7 +14,7 @@
 >  <summary>More Info</summary>
 >  
 >\
->There are many features that many server owners and admins consider "cheaty". Before using this mod on servers, ensure you know if certain features are permitted.
+>There are many features that many server owners and admins consider "cheaty". Before using this mod on servers, ensure you know if certain features are disallowed.
 >
 >Some features may be automatically flagged by several anti-cheat systems. Most notably these include many of the clicking and block placing related features (including hand restock). This is likely due to item use or selected slot change packets being sent faster than the vanilla client typically would. Flexible Block Placement and Accurate Block Placement features work by clicking on the target position's air block, which can also be flagged by anti-cheat systems.
 ></details>
