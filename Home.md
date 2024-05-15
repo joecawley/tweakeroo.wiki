@@ -21,7 +21,7 @@
 ***
 
 ## Config Menu
-* Generic
+* [Generic](wiki/Generic)
 * Fixes
 * Tweaks
 * Hotkeys
