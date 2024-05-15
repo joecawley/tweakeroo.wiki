@@ -103,7 +103,7 @@ Overrides the player's block placement reach distance with the one set in `Gener
 ### Block Type Break Restriction
 Restricts which blocks you are able to break.\
 \
-**SEE:** [`blockBreakRestriction`](block-reach-override) config in the `Lists` menu.
+**SEE:** [`blockBreakRestriction`](#fixes) config in the `Lists` menu.
 ***
 ***
 ***
