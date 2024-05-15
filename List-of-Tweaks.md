@@ -32,20 +32,38 @@ Inverts whether the player must be sneaking to target hangable entities (Item Fr
 >Requires the `Hangable Entity Targeting Bypass` tweak to be enabled for this option to have any effect.
 ***
 ### itemUsePacketCheckBypass
+Bypass the distance/coordinate check added in 1.18.2.
+<details>
+
+<summary>More Info</summary>
+
+The check breaks the `Accurate Placement Protocol` and causes any blocks place with a property (e.g. rotation) to become ghost blocks.
+
+There is no need to ever disable this option.
+
+</details>
+
 ***
 ### mapPreviewRequireShift
+Whether holding shift is required for the `Map Preview` tweak.
 ***
 ### permanentSneakAllowInGUIs
+Allows the `Permanent Sneak` tweak to work while GUIs are open.
 ***
 ### placementRestrictionTiedToFast
+Whether the `Placement Restriction Mode` will toggle on/off when you toggle `Fast Placement Mode` on/off.
 ***
 ### potionWarningBeneficialOnly
+Whether only potions marked as "beneficial" will show warnings.
 ***
 ### rememberFlexibleFromClick
+Whether the `Flexible Block Placement` status will be remembered from the first placed block for the duration the use key (right click) is held down.
 ***
 ### shulkerDisplayBgColor
+Whether the `Shulker Box Preview` tooltip should match the colour of the shulker box.
 ***
 ### shulkerDisplayRequireShift
+Whether holding shift is required for the `Shulker Box Preview` tooltip.
 ***
 # Fixes
 
