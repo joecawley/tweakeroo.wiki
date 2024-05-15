@@ -21,11 +21,11 @@
 ***
 
 ## Config Menu
-* [Generic](wiki/Generic)
-* Fixes
-* Tweaks
-* Hotkeys
-* Yeets
+* [Generic](wiki/Config-Menu#generic)
+* [Fixes](wiki/Config-Menu#fixes)
+* [Tweaks](wiki/Config-Menu#tweaks)
+* [Hotkeys](wiki/Config-Menu#hotkeys)
+* [Yeets](wiki/Config-Menu#yeets)
 
 ## My Other Mods
 * [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib)
