@@ -29,16 +29,16 @@
 
 ## My Other Mods
 * **MaLiLib**\
-[Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | Wiki
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | [Wiki](/wiki)
 
 * **Litematica**\
-[Curseforge](https://www.curseforge.com/minecraft/mc-mods/litematica) | [Modrinth](https://www.modrinth.com) | Wiki
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/litematica) | [Modrinth](https://www.modrinth.com) | [Wiki](/wiki)
 
 * **MiniHUD**\
-[Curseforge](https://www.curseforge.com/minecraft/mc-mods/minihud) | [Modrinth](https://www.modrinth.com) | Wiki
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/minihud) | [Modrinth](https://www.modrinth.com) | [Wiki](/wiki)
 
 * **Item Scroller**\
-[Curseforge](https://www.curseforge.com/minecraft/mc-mods/item-scroller) | [Modrinth](https://www.modrinth.com) | Wiki
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/item-scroller) | [Modrinth](https://www.modrinth.com) | [Wiki](/wiki)
 
 <details>
 
