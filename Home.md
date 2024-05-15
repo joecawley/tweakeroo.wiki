@@ -20,7 +20,7 @@
 ></details>
 ***
 
-## Config Menu
+## Menu
 * [Generic](wiki/Config-Menu#generic)
 * [Fixes](wiki/Config-Menu#fixes)
 * [Tweaks](wiki/Config-Menu#tweaks)
