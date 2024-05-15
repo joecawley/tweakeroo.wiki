@@ -81,6 +81,24 @@ Fixes Ravagers breaking blocks on the client side, preventing ghost blocks/block
 ***
 ***
 # Tweaks
+### Accurate Block Placement
+A simpler version of `Flexible Block Placement` (similar to the Carpet mod) basically either facing into or out from the block face clicked on.
+***
+### After Clicker
+Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
+> [!TIP]
+> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+***
+### Aim Lock
+Prevents the mouse from changing the player's facing direction by locks the yaw and pitch rotations to the current direction the player is looking.
+***
+### Angel Block
+Allows the placement of blocks in mid-air. Only works in creative mode.
+***
+### Block Reach Override
+Overrides the player's block placement reach distance with the one set in `Generic >> blockReachDistance`.
+> [!NOTE]
+> This feature 
 ***
 ***
 ***
