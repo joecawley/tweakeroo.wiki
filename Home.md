@@ -6,7 +6,7 @@
 
 ***
 > [!NOTE]
-> As of version 0.8.0 and later, Tweakeroo also requires the [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) library mod. <a href="https://www.curseforge.com/minecraft/mc-mods/malilib" target="_blank">MaLiLib</a>
+> As of version 0.8.0 and later, Tweakeroo also requires the [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib) library mod.
 
 > [!CAUTION]
 > **This mod contains several features that may get you banned from multiplayer servers!**
