@@ -33,8 +33,18 @@
 * [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud)
 * [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller)
 
+<details>
+
+<summary>Development Builds</summary>
+
 ### Development Builds
-There are (at least at times) development versions of my mods available for various versions available [here](https://masa.dy.fi/mcmods/client_mods/?mcver=All&loader=any)
+
+There are (at least at times) developmental versions of my mods available [here](https://masa.dy.fi/mcmods/client_mods/?mcver=All&loader=any)
+
+If you encounter bugs, try to update all the mods you have installed from the development page, as many bugs may have been fixed in newer versions
+(There are at times changes in malilib or the mods that require both of them to be updated at the same time!)
+
+</details>
 
 ## Contact
 If you have questions or need help, the best and fastest way to get answers is on my [Discord Server](https://discord.com/invite/2FgywHj).
