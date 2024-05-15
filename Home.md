@@ -28,11 +28,17 @@
 * [Yeets](wiki/Menu#yeets)
 
 ## My Other Mods
-* ###### **MaLiLib**\
-[\[Mod Page\]](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Wiki]
-* [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)
-* [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud)
-* [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller)
+* **MaLiLib**\
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | Wiki
+
+* **Litematica**\
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/litematica) | [Modrinth](https://www.modrinth.com) | Wiki
+
+* **MiniHUD**\
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/minihud) | [Modrinth](https://www.modrinth.com) | Wiki
+
+* **Item Scroller**\
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/item-scroller) | [Modrinth](https://www.modrinth.com) | Wiki
 
 <details>
 
