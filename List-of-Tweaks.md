@@ -66,6 +66,15 @@ Whether the `Shulker Box Preview` tooltip should match the colour of the shulker
 Whether holding shift is required for the `Shulker Box Preview` tooltip.
 ***
 # Fixes
+### elytraFix
+Elytra landing fix by Earthcomputer and Nessie
+The elytra deployment fix is now in vanilla, so this will only affect landing.
+***
+### macHorizontalScroll
+Applies the same fix as the [HScroll](https://github.com/andyvanee/hscroll) mod while being compatible with MaLiLib based mods.
+***
+### ravagerClientBlockBreakFix
+Fixes Ravagers breaking blocks on the client side, preventing ghost blocks/block desyncs.
 
 # Tweaks
 
