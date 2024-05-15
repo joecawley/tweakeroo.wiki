@@ -20,12 +20,12 @@
 ></details>
 ***
 
-## Menu
-* [Generic](wiki/Menu#generic)
-* [Fixes](wiki/Menu#fixes)
-* [Tweaks](wiki/Menu#tweaks)
-* [Hotkeys](wiki/Menu#hotkeys)
-* [Yeets](wiki/Menu#yeets)
+## List of Tweaks
+* [Generic](wiki/list-of-tweaks#generic)
+* [Fixes](wiki/list-of-tweaks#fixes)
+* [Tweaks](wiki/list-of-tweaks#tweaks)
+* [Hotkeys](wiki/list-of-tweaks#hotkeys)
+* [Yeets](wiki/list-of-tweaks#yeets)
 
 ## My Other Mods
 * **MaLiLib**\
