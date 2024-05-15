@@ -96,9 +96,14 @@ Prevents the mouse from changing the player's facing direction by locks the yaw 
 Allows the placement of blocks in mid-air. Only works in creative mode.
 ***
 ### Block Reach Override
-Overrides the player's block placement reach distance with the one set in `Generic >> blockReachDistance`.
-> [!NOTE]
-> This feature 
+Overrides the player's block placement reach distance with the one set in `Generic >> blockReachDistance`. 
+> [!WARNING]
+> This feature may not work at all on multiplayer servers or may have limited functionality.
+***
+### Block Type Break Restriction
+Restricts which blocks you are able to break.\
+\
+**SEE:** [`blockBreakRestriction`](wiki/block-reach-override) config in the `Lists` menu.
 ***
 ***
 ***
