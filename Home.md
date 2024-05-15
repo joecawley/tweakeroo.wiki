@@ -11,7 +11,7 @@
 > [!CAUTION]
 > **This mod contains several features that may get you banned from multiplayer servers!**\
 > \
-> <sub>[Read more](/wiki#multiplayer-warning)</sub>
+> <sub>[Read more](docs/wiki#multiplayer-warning)</sub>
 ***
 
 ## Config Menu
