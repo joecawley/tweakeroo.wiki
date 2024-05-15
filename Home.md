@@ -28,7 +28,8 @@
 * [Yeets](wiki/Menu#yeets)
 
 ## My Other Mods
-* [MaLiLib](https://www.curseforge.com/minecraft/mc-mods/malilib)
+* MaLiLib\
+[\[Mod Page\]](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Wiki]
 * [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)
 * [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud)
 * [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller)
