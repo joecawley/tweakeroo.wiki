@@ -26,6 +26,23 @@ There are many features that many server owners and admins consider "cheaty". Be
 
 Some features may be automatically flagged by several anti-cheat systems. Most notably these include many of the clicking and block placing related features (including hand restock). This is likely due to item use or selected slot change packets being sent faster than the vanilla client typically would. Flexible Block Placement and Accurate Block Placement features work by clicking on the target position's air block, which can also be flagged by anti-cheat systems.
 
+<details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Javascript
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
+
 
 ## Contact
 If you have questions or need help, the best and fastest way to get answers is on my [Discord Server](https://discord.com/invite/2FgywHj).
