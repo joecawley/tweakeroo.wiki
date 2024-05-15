@@ -65,6 +65,8 @@ Whether the `Shulker Box Preview` tooltip should match the colour of the shulker
 ### shulkerDisplayRequireShift
 Whether holding shift is required for the `Shulker Box Preview` tooltip.
 ***
+***
+***
 # Fixes
 ### elytraFix
 Elytra landing fix by Earthcomputer and Nessie
@@ -75,9 +77,15 @@ Applies the same fix as the [HScroll](https://github.com/andyvanee/hscroll) mod 
 ***
 ### ravagerClientBlockBreakFix
 Fixes Ravagers breaking blocks on the client side, preventing ghost blocks/block desyncs.
-
+***
+***
+***
 # Tweaks
-
+***
+***
+***
 # Hotkeys
-
+***
+***
+***
 # Yeets
