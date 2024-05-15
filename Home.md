@@ -27,6 +27,12 @@
 * Hotkeys
 * Yeets
 
+## Other Mods
+[MaLiLib](~https://www.curseforge.com/minecraft/mc-mods/malilib)
+[Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica)
+[MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud)
+[Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller)
+
 ## Contact
 If you have questions or need help, the best and fastest way to get answers is on my [Discord Server](https://discord.com/invite/2FgywHj).
 \
