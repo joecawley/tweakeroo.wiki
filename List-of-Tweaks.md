@@ -103,7 +103,32 @@ Overrides the player's block placement reach distance with the one set in `Gener
 ### Block Type Break Restriction
 Restricts which blocks you are able to break.\
 \
-**SEE:** [`blockBreakRestriction`](#fixes) config in the `Lists` menu.
+**SEE:** [`blockBreakRestriction`](#fixes) config in the `Lists` menu to edit which blocks are restricted.
+***
+### Breaking Grid
+Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
+\
+**SEE:** [`breakingGridSize`](#fixes) config in the `Generic` menu to edit the grid size.
+***
+### Breaking Restriction
+***
+### ChatBackgroundColor
+***
+### Chat Persistent Text
+***
+### Chat Timestamp
+***
+### Command Block Extra Fields
+***
+### Custom Fly Deceleration
+***
+### Custom Inventory Screen Scale
+***
+### Elytra Camera
+***
+### Entity Reach Override
+***
+### Entity Type Attack Restriction
 ***
 ***
 ***
