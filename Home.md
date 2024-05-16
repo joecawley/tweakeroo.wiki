@@ -2,7 +2,13 @@
 ![](https://imgur.com/vB45P9u.png)
 \
 \
-****Tweakeroo is a client-side mod which adds a variety of different "tweaks" to the game, ranging from vanilla bug-fixes to quality-of-life changes which are sure to make your Minecraft experience even more enjoyable!****
+**Tweakeroo is a client-side mod which adds a variety of different "tweaks" to the game, ranging from vanilla bug-fixes to quality-of-life changes which are sure to make your Minecraft experience even more enjoyable!**
+
+### Default Keybinds
+
+|Description|Keybind|
+|---|---|
+| Main Menu | `M` + `X`|
 
 ***
 > [!NOTE]
