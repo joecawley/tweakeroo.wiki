@@ -72,8 +72,14 @@ Prevents the server from overriding the durability or stack size of items being 
 Enables `slotSyncWorkaround` at all times, instead of only when using the `Fast Right Click` and `Fast Block Placement` tweaks. This is useful for functionality with other mods that may also quickly use items. (e.g Litematica's `Easy Place Mode`)
 ***
 ### snapAimIndicator
+Whether to render the snap aim angle indicator.
+
 <img src="https://imgur.com/F6xHOXO.png" alt="drawing" width="80%"/>
 
+***
+### snapAimOnlyCloseToAngle
+`Snap Aim` will only snap to the angle value set in `snapAimStep` when the player's aim is within a specified distance.\
+This distance can be specified in `snapAimThresholdPitch` and `snapAimThresholdYaw`.
 ***
 ***
 ***
