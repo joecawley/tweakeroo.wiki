@@ -65,6 +65,16 @@ Whether the `Shulker Box Preview` tooltip should match the colour of the shulker
 ### shulkerDisplayRequireShift
 Whether holding shift is required for the `Shulker Box Preview` tooltip.
 ***
+### slotSyncWorkaround
+Prevents the server from overriding the durability or stack size of items being used quickly. (e.g. `Fast Right Click`, `Fast Block Placement` tweaks.)
+***
+### slotSyncWorkaroundAlways
+Enables `slotSyncWorkaround` at all times, instead of only when using the `Fast Right Click` and `Fast Block Placement` tweaks. This is useful for functionality with other mods that may also quickly use items. (e.g Litematica's `Easy Place Mode`)
+***
+### snapAimIndicator
+<img src="https://imgur.com/F6xHOXO.png" alt="drawing" width="80%"/>
+
+***
 ***
 ***
 # Fixes
