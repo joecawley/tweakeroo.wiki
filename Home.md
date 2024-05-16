@@ -33,7 +33,7 @@
 * [Hotkeys](wiki/list-of-tweaks#hotkeys)
 * [Yeets](wiki/list-of-tweaks#yeets)
 
-## My Other Mods
+## My Mods
 * **MaLiLib**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
