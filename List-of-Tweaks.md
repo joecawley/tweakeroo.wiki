@@ -81,6 +81,14 @@ Whether to render the snap aim angle indicator.
 `Snap Aim` will only snap to the angle value set in `snapAimStep` when the player's aim is within a specified distance.\
 This distance can be specified in `snapAimThresholdPitch` and `snapAimThresholdYaw`.
 ***
+### snapAimPitchOvershoot
+Whether or not to allow overshooting the pitch angle from the normal +/- 90° up to +/- 180°.
+***
+### zoomAdjustMouseSensitivity
+Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotkey is pressed.
+***
+### 
+***
 ***
 ***
 # Fixes
