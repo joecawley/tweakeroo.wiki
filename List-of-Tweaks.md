@@ -190,7 +190,7 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Item Swap Durability Threshold
 ***
 ### Map Preview Size
-The size of map previews in GUIs.
+The size of map previews in GUIs in pixels.
 
 Preview Size `160`            |  Preview Size `256`
 :-------------------------:|:-------------------------:
