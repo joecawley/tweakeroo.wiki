@@ -178,10 +178,6 @@ Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
 ***
 ### Breaking Restriction
 
-<img src="https://imgur.com/0VqLEDf.gif" alt="drawing" width="80"/>
-
-![](https://imgur.com/5qDJ9XM.gif)
-
 ***
 ### ChatBackgroundColor
 ***
