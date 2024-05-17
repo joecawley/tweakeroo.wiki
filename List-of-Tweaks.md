@@ -170,24 +170,36 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Fast Right Click Count
 ***
 ### Fill Clone Limit
+
 ***
 ### Fly Deceleration Factor
+How quickly the player will stop while flying when the `Custom Fly Deceleration` tweak is enabled.
 ***
 ### Fly Speed Preset 1 - 4
+The fly speed for the `Fly Speed Presets 1-4` tweaks.
 ***
 ### Gamma Override Value
+The gamma value used when the `Gamma Override` tweak is enabled.
 ***
 ### Hand Restock Pre Threshold
+The stack size at which the `Hand Restock` tweak will restock if `Hand Restock Pre` is also enabled.
 ***
 ### Hotbar Slot Cycle Max
+The last hotbar slot used for the `Hotbar Slot Cycle` tweak. The hotbar cycle will return to slot 1 after this max slot value.
 ***
 ### Hotbar Slot Randomizer Max
+The last hotbar slot used for the `Hotbar Slot Randomizer` tweak. The random hotbar slot will be picked from slot 1 to this max slot value.
 ***
 ### Hotbar Swap Overlay Offset X
+The horizontal offset for the `Hotbar Swap Base` overlay.
 ***
 ### Hotbar Swap Overlay Offset Y
+The vertical offset for the `Hotbar Swap Base` overlay.
 ***
 ### Item Swap Durability Threshold
+The durability in uses left for the `Swap Almost Broken Tools` tweak.
+>[!NOTE]
+> If this value is set above a tool's total durability, the tool will be swapped at 5% durability.
 ***
 ### Map Preview Size
 The size of map previews in GUIs in pixels.
@@ -220,7 +232,8 @@ The maximum number of blocks the player is able to place per right click if the 
 > Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Potion Warning Threshold
-The remaining duration of potion effects before the `Potion Warning` will show.
+The remaining duration (in ticks) of potion effects before the `Potion Warning` will show.\
+> NOTE: There are 20 ticks in 1 second.
 ***
 ### Render Limit Item
 Maximum number of dropped item entities rendered per frame.
