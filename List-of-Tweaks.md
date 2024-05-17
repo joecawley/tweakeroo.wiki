@@ -3,24 +3,66 @@
 `Flexible Block Placement` and `Accurate Block Placement` will use the protocol implemented by Carpet mod.
 > [!IMPORTANT]
 > This is required for any block rotations to work, except for blocks whose orientation is determined by the block face it is placed on (hoppers, logs etc.)
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### clientPlacementRotation
 Enable single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### fastLeftClickAllowTools
 Allow `Fast Left Click` to work in survival while also holding tools
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### fastPlacementRememberOrientation
 `Fast Block Placement` will remember the orientation of the first block you place. Otherwise block orientation will only be remembered with `Flexible Block Placement` enabled.
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### freeCameraPlayerInputs
 Attack (left click) and use (right click) actions while in `Free Camera` mode are executed through the actual player.
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### freeCameraPlayerMovement
 Movement inputs while in `Free Camera` mode will move the player instead of the camera.
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### handRestockPre
 Items will be restocked to the hand before the hand is empty.
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
 ***
 ### hangableEntityBypassInverse
 Inverts whether the player must be sneaking to target hangable entities (Item Frame or Painting)
