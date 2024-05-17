@@ -192,7 +192,9 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Map Preview Size
 The size of map previews in GUIs.
 
-<img src="https://imgur.com/ZryrCje.png" alt="drawing" width="50%"/>
+Preview Size `160`            |  Preview Size `256`
+:-------------------------:|:-------------------------:
+![](https://imgur.com/ZryrCje.png)  |  ![](https://imgur.com/bQFKJ0V.png)
 
 ***
 ### Periodic Attack Interval
