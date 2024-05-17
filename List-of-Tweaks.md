@@ -1,5 +1,5 @@
 # Generic
-### carpetAccuratePlacementProtocol
+### Carpet Accurate Placement Protocol
 `Flexible Block Placement` and `Accurate Block Placement` will use the protocol implemented by Carpet mod.
 > [!IMPORTANT]
 > This is required for any block rotations to work, except for blocks whose orientation is determined by the block face it is placed on (hoppers, logs etc.)
