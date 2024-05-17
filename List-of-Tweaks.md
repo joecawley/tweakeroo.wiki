@@ -10,7 +10,7 @@
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### clientPlacementRotation
+### Client Placement Rotation
 Enable single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
 
 | Description  | Value |
@@ -19,7 +19,7 @@ Enable single player and client side placement rotations, such as `Accurate Plac
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### fastLeftClickAllowTools
+### Fast Left Click Allow Tools
 Allow `Fast Left Click` to work in survival while also holding tools
 
 | Description  | Value |
@@ -28,7 +28,7 @@ Allow `Fast Left Click` to work in survival while also holding tools
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### fastPlacementRememberOrientation
+### Fast Placement Remember Orientation
 `Fast Block Placement` will remember the orientation of the first block you place. Otherwise block orientation will only be remembered with `Flexible Block Placement` enabled.
 
 | Description  | Value |
@@ -37,7 +37,7 @@ Allow `Fast Left Click` to work in survival while also holding tools
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### freeCameraPlayerInputs
+### Free Camera Player Inputs
 Attack (left click) and use (right click) actions while in `Free Camera` mode are executed through the actual player.
 
 | Description  | Value |
@@ -46,7 +46,7 @@ Attack (left click) and use (right click) actions while in `Free Camera` mode ar
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### freeCameraPlayerMovement
+### Free Camera Player Movement
 Movement inputs while in `Free Camera` mode will move the player instead of the camera.
 
 | Description  | Value |
@@ -55,7 +55,7 @@ Movement inputs while in `Free Camera` mode will move the player instead of the 
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### handRestockPre
+### Hand Restock Pre
 Items will be restocked to the hand before the hand is empty.
 
 | Description  | Value |
@@ -64,7 +64,7 @@ Items will be restocked to the hand before the hand is empty.
 | Default Value  | `false`  |
 | Possible Values  | `true` `false`  |
 ***
-### hangableEntityBypassInverse
+### Hangable Entity Bypass Inverse
 Inverts whether the player must be sneaking to target hangable entities (Item Frame or Painting)
 | VALUE  | RESULT |
 | ------------- | ------------- |
@@ -73,7 +73,7 @@ Inverts whether the player must be sneaking to target hangable entities (Item Fr
 > [!IMPORTANT]
 >Requires the `Hangable Entity Targeting Bypass` tweak to be enabled for this option to have any effect.
 ***
-### itemUsePacketCheckBypass
+### Item Use Packet Check Bypass
 Bypass the distance/coordinate check added in 1.18.2.
 <details>
 
@@ -86,62 +86,162 @@ There is no need to ever disable this option.
 </details>
 
 ***
-### mapPreviewRequireShift
+### Map Preview Require Shift
 Whether holding shift is required for the `Map Preview` tweak.
 ***
-### permanentSneakAllowInGUIs
+### Permanent Sneak Allow In GUIs
 Allows the `Permanent Sneak` tweak to work while GUIs are open.
 ***
-### placementRestrictionTiedToFast
+### Placement Restriction Tied To Fast
 Whether the `Placement Restriction Mode` will toggle on/off when you toggle `Fast Placement Mode` on/off.
 ***
-### potionWarningBeneficialOnly
-Whether only potions marked as "beneficial" will show warnings.
+### Potion Warning Beneficial Only
+Whether only potions marked as "beneficial" will show warnings when about to run out.
 ***
-### rememberFlexibleFromClick
+### Remember Flexible From Click
 Whether the `Flexible Block Placement` status will be remembered from the first placed block for the duration the use key (right click) is held down.
 ***
-### shulkerDisplayBgColor
+### Shulker Display Bg Color
 Whether the `Shulker Box Preview` tooltip should match the colour of the shulker box.
 ***
-### shulkerDisplayRequireShift
+### Shulker Display Require Shift
 Whether holding shift is required for the `Shulker Box Preview` tooltip.
 ***
-### slotSyncWorkaround
+### Slot Sync Workaround
 Prevents the server from overriding the durability or stack size of items being used quickly. (e.g. `Fast Right Click`, `Fast Block Placement` tweaks.)
 ***
-### slotSyncWorkaroundAlways
+### Slot Sync Workaround Always
 Enables `slotSyncWorkaround` at all times, instead of only when using the `Fast Right Click` and `Fast Block Placement` tweaks. This is useful for functionality with other mods that may also quickly use items. (e.g Litematica's `Easy Place Mode`)
 ***
-### snapAimIndicator
+### Snap Aim Indicator
 Whether to render the snap aim angle indicator.
 
 <img src="https://imgur.com/F6xHOXO.png" alt="drawing" width="80%"/>
 
 ***
-### snapAimOnlyCloseToAngle
+### Snap Aim Only Close To Angle
 `Snap Aim` will only snap to the angle value set in `snapAimStep` when the player's aim is within a specified distance.\
 This distance can be specified in `snapAimThresholdPitch` and `snapAimThresholdYaw`.
 ***
-### snapAimPitchOvershoot
+### Snap Aim Pitch Overshoot
 Whether or not to allow overshooting the pitch angle from the normal +/- 90° up to +/- 180°.
 ***
-### zoomAdjustMouseSensitivity
+### Zoom Adjust Mouse Sensitivity
 Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotkey is pressed.
 ***
-### 
+### Block Type Break Restriction Warn
+***
+### Breaking Restriction Mode
+***
+### Elytra Camera Indicator
+***
+### Entity Type Attack Restriction Warn
+***
+### Placement Restriction Mode
+***
+### Hotbar Swap Overlay Alignment
+***
+### Snap Aim Mode
+***
+### Chat Time Format
+***
+### Chat Background Color
+***
+### Flexible Block Placement Overlay Color
+***
+### Snap Aim Indicator Color
+***
+### After Clicker Click Count
+***
+### Block Reach Distance
+***
+### Angel Block Placement Distance
+***
+### Breaking Grid Size
+***
+### Custom Inventory GUI Scale
+***
+### Entity Reach Distance
+***
+### Fast Block Placement Count
+***
+### Fast Left Click Count
+***
+### Fast Right Click Count
+***
+### Fill Clone Limit
+***
+### Fly Deceleration Factor
+***
+### Fly Speed Preset 1 - 4
+***
+### Gamma Override Value
+***
+### Hand Restock Pre Threshold
+***
+### Hotbar Slot Cycle Max
+***
+### Hotbar Slot Randomizer Max
+***
+### Hotbar Swap Overlay Offset X
+***
+### Hotbar Swap Overlay Offset Y
+***
+### Item Swap Durability Threshold
+***
+### Map Preview Size
+***
+### Periodic Attack Interval
+***
+### Periodic Use Interval
+***
+### Periodic Hold Attack Duration
+***
+### Periodic Hold Attack Interval
+***
+### Periodic Hold Use Duration
+***
+### Periodic Hold Use Interval
+***
+### Placement Grid Size
+***
+### Placement Limit
+***
+### Potion Warning Threshold
+***
+### Render Limit Item
+***
+### Render Limit XP Orb
+***
+### Sculk Sensor Pulse Length
+***
+### Snap Aim Pitch Step
+***
+### Snap Aim Threshold Pitch
+***
+### Snap Aim Threshold Yaw
+***
+### Snap Aim Yaw Step
+***
+### Structure Block Max Size
+***
+### Tool Switchable Slots
+***
+### Tool Switch Ignored Slots
+***
+### Zoom FOV
 ***
 ***
 ***
 # Fixes
-### elytraFix
+### Elytra Fix
 Elytra landing fix by Earthcomputer and Nessie
 The elytra deployment fix is now in vanilla, so this will only affect landing.
 ***
-### macHorizontalScroll
+### Mac Horizontal Scroll
 Applies the same fix as the [HScroll](https://github.com/andyvanee/hscroll) mod while being compatible with MaLiLib based mods.
 ***
-### ravagerClientBlockBreakFix
+### Ravager Client Block Break Fix
 Fixes Ravagers breaking blocks on the client side, preventing ghost blocks/block desyncs.
 ***
 ***
