@@ -190,6 +190,10 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Item Swap Durability Threshold
 ***
 ### Map Preview Size
+The size of map previews in GUIs.
+
+<img src="https://imgur.com/ZryrCje.png" alt="drawing" width="50%"/>
+
 ***
 ### Periodic Attack Interval
 ***
@@ -204,6 +208,9 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Periodic Hold Use Interval
 ***
 ### Placement Grid Size
+The grid interval size for the `Grid Placement Mode` tweak.
+> [!TIP]
+> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Placement Limit
 The maximum number of blocks the player is able to place per right click if the `Placement Limit` tweak is enabled.
