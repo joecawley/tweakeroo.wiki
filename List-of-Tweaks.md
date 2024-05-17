@@ -214,22 +214,33 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Render Limit XP Orb
 ***
 ### Sculk Sensor Pulse Length
+The pulse length for Sculk Sensors when the `Sculk Pulse Length` tweak is enabled.
 ***
 ### Snap Aim Pitch Step
+The pitch angle step of `Snap Aim`.
 ***
 ### Snap Aim Threshold Pitch
+The pitch angle threshold in which the player's rotation will snap to using `Snap Aim`.
 ***
 ### Snap Aim Threshold Yaw
+The yaw angle threshold in which the player's rotation will snap to using `Snap Aim`.
 ***
 ### Snap Aim Yaw Step
+The yaw angle step of `Snap Aim`.
 ***
 ### Structure Block Max Size
+The maximum dimensions for a structure block's saved area.
 ***
 ### Tool Switchable Slots
+The hotbar slots that the `Tool Switch` tweak is allowed to switch tools to.
+>[!NOTE]
+>Tool Switch will still switch to tools outside of the specified slots if the correct tool is already on the hotbar.
 ***
 ### Tool Switch Ignored Slots
+The hotbar slots that are ignored when using the `Tool Switch` tweak. Effectively disabling the tweak when using the specified hotbar slots.
 ***
 ### Zoom FOV
+The FOV value used for the `Zoom` tweak.
 ***
 ***
 ***
