@@ -206,12 +206,20 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Placement Grid Size
 ***
 ### Placement Limit
+The maximum number of blocks the player is able to place per right click if the `Placement Limit` tweak is enabled.
+> [!TIP]
+> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Potion Warning Threshold
+The remaining duration of potion effects before the `Potion Warning` will show.
 ***
 ### Render Limit Item
+Maximum number of dropped item entities rendered per frame.
+Set to `-1` to disable.
 ***
 ### Render Limit XP Orb
+Maximum number of XP orb entities rendered per frame.
+Set to `-1` to disable.
 ***
 ### Sculk Sensor Pulse Length
 The pulse length for Sculk Sensors when the `Sculk Pulse Length` tweak is enabled.
