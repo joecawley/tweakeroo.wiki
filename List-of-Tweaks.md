@@ -110,7 +110,7 @@ Whether the `Shulker Box Preview` tooltip should match the colour of the shulker
 
 ***
 ### Shulker Display Require Shift
-Whether holding shift is required for the `Shulker Box Preview` tooltip.
+Whether holding shift is required for the `Shulker Box Preview` tooltip to display.
 ***
 ### Slot Sync Workaround
 Prevents the server from overriding the durability or stack size of items being used quickly. (e.g. `Fast Right Click`, `Fast Block Placement` tweaks.)
