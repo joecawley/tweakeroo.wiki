@@ -103,6 +103,11 @@ Whether the `Flexible Block Placement` status will be remembered from the first 
 ***
 ### Shulker Display Bg Color
 Whether the `Shulker Box Preview` tooltip should match the colour of the shulker box.
+
+`False`           |  `True` (Default Box) | `True` (Orange Box)
+:-------------------------:|:-------------------------:|:-------------------------:
+[![](https://imgur.com/pMtSYPC.png)](https://imgur.com/viyJqow.png)  |  ![](https://imgur.com/egV0US5.png)  |  ![](https://imgur.com/viyJqow.png)
+
 ***
 ### Shulker Display Require Shift
 Whether holding shift is required for the `Shulker Box Preview` tooltip.
