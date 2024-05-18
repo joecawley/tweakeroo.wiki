@@ -207,7 +207,7 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Breaking Grid Size
 The grid interval size when using the `Grid Breaking Mode` tweak.
 > [!TIP]
-> Quickly adjust the value scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Custom Inventory GUI Scale
 The GUI scale value  used for inventory screens when `Custom Inventory Screen Scale` is enabled.
