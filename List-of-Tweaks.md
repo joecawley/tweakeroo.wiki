@@ -205,19 +205,31 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Angel Block Placement Distance
 ***
 ### Breaking Grid Size
+The grid interval size when using the `Grid Breaking Mode` tweak.
+> [!TIP]
+> Quickly adjust the value scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Custom Inventory GUI Scale
+The GUI scale value  used for inventory screens when `Custom Inventory Screen Scale` is enabled.
 ***
 ### Entity Reach Distance
+The entity reach distance when using the `Entity Reach Override` tweak.
+>[!WARNING]
+>Do no use a value `0.5 - 1` higher than the server game rules.
 ***
 ### Fast Block Placement Count
+The max number of block to place per game tick when using the `Fast Block Placement` tweak.
 ***
 ### Fast Left Click Count
+The number of left clicks per game tick when `Fast Left Click` tweak is used.
 ***
 ### Fast Right Click Count
+The number of right clicks per game tick when `Fast Right Click` tweak is used.
 ***
 ### Fill Clone Limit
-
+Adjusts the size limit of the `/fill` and `/clone` vanilla commands.
+> [!NOTE]
+> These values can also be changed with the vanilla gamerule `commandModificationBlockLimit`.
 ***
 ### Fly Deceleration Factor
 How quickly the player will stop while flying when the `Custom Fly Deceleration` tweak is enabled.
@@ -271,12 +283,12 @@ Preview Size `160`            |  Preview Size `256`
 ### Placement Grid Size
 The grid interval size for the `Grid Placement Mode` tweak.
 > [!TIP]
-> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Placement Limit
 The maximum number of blocks the player is able to place per right click if the `Placement Limit` tweak is enabled.
 > [!TIP]
-> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Potion Warning Threshold
 The remaining duration (in ticks) of potion effects before the `Potion Warning` will show.\
@@ -341,7 +353,7 @@ A simpler version of `Flexible Block Placement` (similar to the Carpet mod) basi
 ### After Clicker
 Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
 > [!TIP]
-> Quickly adjust the amount of clicks by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
 ### Aim Lock
 Prevents the mouse from changing the player's facing direction by locks the yaw and pitch rotations to the current direction the player is looking.
