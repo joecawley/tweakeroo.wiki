@@ -177,22 +177,29 @@ Whether or not to allow overshooting the pitch angle from the normal +/- 90° up
 Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotkey is pressed.
 ***
 ### Block Type Break Restriction Warn
+The type of warning message to show when using the `Block Type Break Restriction` tweak.
 ***
 ### Breaking Restriction Mode
+The breaking restriction mode used when the `Breaking Restriction` tweak is enabled.
 ***
 ### Elytra Camera Indicator
+When to render the pitch angle indicator when the `Elytra Camera` tweak is enabled.
 ***
 ### Entity Type Attack Restriction Warn
+The type of warning message to show when using the `Entity Type Attack Restriction` tweak.
 ***
 ### Placement Restriction Mode
+The placement restriction mode used when the `Placement Restriction` tweak is enabled.
 ***
 ### Hotbar Swap Overlay Alignment
+The screen positioning of the `Hotbar Swap Overlay` tweak.
 ***
 ### Snap Aim Mode
+Which snap aim mode to use.
 ***
 ### Chat Time Format
 The timestamp format for chat messages when the `Chat Timestamp` tweak is enabled.
-> Uses the [Java SimpleDataFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
+> Uses the [Java SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 ***
 ### Chat Background Color
 The color of the background behind chat when the `Chat Background Color` tweak is enabled.
