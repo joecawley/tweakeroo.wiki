@@ -106,7 +106,7 @@ Whether the `Shulker Box Preview` tooltip should match the colour of the shulker
 
 `False`           |  `True` (Default Box) | `True` (Orange Box)
 :-------------------------:|:-------------------------:|:-------------------------:
-[![](https://imgur.com/pMtSYPC.png)](https://imgur.com/viyJqow.png)  |  ![](https://imgur.com/egV0US5.png)  |  ![](https://imgur.com/viyJqow.png)
+[![](https://imgur.com/pMtSYPC.png)](https://i.imgur.com/viyJqow.png)  |  [![](https://imgur.com/egV0US5.png)](https://i.imgur.com/egV0US5.png)  |  [![](https://imgur.com/viyJqow.png)](https://i.imgur.com/viyJqow.png)
 
 ***
 ### Shulker Display Require Shift
