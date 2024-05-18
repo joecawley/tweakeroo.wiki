@@ -205,7 +205,7 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Angel Block Placement Distance
 ***
 ### Breaking Grid Size
-The grid interval size when using the `Grid Breaking Mode` tweak.
+The grid interval size when using the `Breaking Grid` tweak.
 > [!TIP]
 > Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
 ***
