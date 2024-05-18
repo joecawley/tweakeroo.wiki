@@ -416,6 +416,128 @@ Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
 ***
 ### Entity Type Attack Restriction
 ***
+### Empty Shulker Boxes Stack
+***
+### Empty Shulker Boxes Stack On Ground
+***
+### Explosion Reduced Particles
+***
+### F3 Cursor
+***
+### Fake Sneaking
+***
+### Fake Sneak Placement
+***
+### Fast Block Placement
+***
+### Fast Left Click
+***
+### Fast Right Click
+***
+### Fill Clone Limit
+***
+### Fly Speed
+***
+### Flexible Block Placement
+***
+### Free Camera
+***
+### Gamma Override
+***
+### Hand Restock
+***
+### Hangable Entity Bypass
+***
+### Hold Attack
+***
+### Hold Use
+***
+### Hotbar Scroll
+***
+### Hotbar Slot Cycle
+***
+### Hotbar Slot Randomizer
+***
+### Hotbar Swap
+***
+### Inventory Preview
+***
+### Item Unstacking Protection
+***
+### Lava Visibility
+***
+### Map Preview
+***
+### Movement Keys Last
+***
+### Periodic Attack
+***
+### Periodic Use
+***
+### Periodic Hold Attack
+***
+### Periodic Hold Use
+***
+### Permanent Sneak
+***
+### Permanent Sprint
+***
+### Placement Grid
+***
+### Placement Limit
+***
+### Placement Restriction
+***
+### Placement Restriction First
+***
+### Placement Restriction Hand
+***
+### Player Inventory Peek
+***
+### Potion Warning
+***
+### Print Death Coordinates
+***
+### Pick Before Place
+***
+### Player List Always Visible
+***
+### Render Edge Chunks
+***
+### Render Invisible Entities
+***
+### Render Limit Entities
+***
+### Repair Mode
+***
+### Sculk Pulse Length
+***
+### Shulker Box Display
+***
+### Sign Copy
+***
+### Snap Aim
+***
+### Snap Aim Lock
+***
+### Sneak 1.15.2
+***
+### Spectator Teleport
+***
+### Structure Block Limit
+***
+### Swap Almost Broken Tools
+***
+### Tab Complete Coordinate
+***
+### Tool Switch
+***
+### Weapon Switch
+***
+### Y Mirror
+***
+### Zoom
+***
 ***
 ***
 # Hotkeys
