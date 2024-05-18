@@ -16,7 +16,7 @@
 </details>
 
 ***
-### Client Placement Rotation
+* ### Client Placement Rotation
 Enable single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
 
 <details>
@@ -31,7 +31,7 @@ Enable single player and client side placement rotations, such as `Accurate Plac
 </details>
 
 ***
-### Fast Left Click Allow Tools
+* ### Fast Left Click Allow Tools
 Allow `Fast Left Click` to work in survival while also holding tools
 
 <details>
