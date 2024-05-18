@@ -1,5 +1,5 @@
 # Generic
-1. ### Carpet Accurate Placement Protocol
+### Carpet Accurate Placement Protocol
 `Flexible Block Placement` and `Accurate Block Placement` will use the protocol implemented by Carpet mod.
 > [!IMPORTANT]
 > This is required for any block rotations to work, except for blocks whose orientation is determined by the block face it is placed on (hoppers, logs etc.)
@@ -16,7 +16,7 @@
 </details>
 
 ***
-* ### Client Placement Rotation
+### Client Placement Rotation
 Enable single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
 
 <details>
@@ -31,7 +31,7 @@ Enable single player and client side placement rotations, such as `Accurate Plac
 </details>
 
 ***
-* ### Fast Left Click Allow Tools
+### Fast Left Click Allow Tools
 Allow `Fast Left Click` to work in survival while also holding tools
 
 <details>
