@@ -191,18 +191,28 @@ Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotk
 ### Snap Aim Mode
 ***
 ### Chat Time Format
+The timestamp format for chat messages when the `Chat Timestamp` tweak is enabled.
+> Uses the [Java SimpleDataFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 ***
 ### Chat Background Color
+The color of the background behind chat when the `Chat Background Color` tweak is enabled.
 ***
 ### Flexible Block Placement Overlay Color
+The block overlay color of the block the player is looking at when using the `Flexible Block Placement` tweak.
 ***
 ### Snap Aim Indicator Color
+The color of the snap aim indicator background.
 ***
 ### After Clicker Click Count
+The number of right clicks to do per place block when the `After Clicker` tweak is enabled.
 ***
 ### Block Reach Distance
+The block reach distance when using the `Block Reach Override` tweak.
+> 64 is the maximum value the sever allows.
 ***
 ### Angel Block Placement Distance
+The distance from the player that blocks can be placed when using the `Angel Block` tweak.
+> 5 is the maximum value the sever allows.
 ***
 ### Breaking Grid Size
 The grid interval size when using the `Breaking Grid` tweak.
@@ -214,6 +224,8 @@ The GUI scale value  used for inventory screens when `Custom Inventory Screen Sc
 ***
 ### Entity Reach Distance
 The entity reach distance when using the `Entity Reach Override` tweak.
+>`64` is the maximum value the sever allows.
+
 >[!WARNING]
 >Do no use a value `0.5 - 1` higher than the server game rules.
 ***
