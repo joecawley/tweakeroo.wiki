@@ -545,3 +545,90 @@ Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
 ***
 ***
 # Yeets
+### Disable Armor Stand Rendering
+***
+### Disable Axe Stripping
+***
+### Disable Bat Spawning
+***
+### Disable Beacon Beam Rendering
+***
+### Disable Block Breaking Particles
+***
+### Disable Double Tap Sprint
+***
+### Disable Boss Bar
+***
+### Disable Boss Fog
+***
+### Disable Chunk Rendering
+***
+### Disable Client Entity Updates
+***
+### Disable Client Light Updates
+***
+### Disable Constant Chunk Saving
+***
+### Disable Creative Menu Infested Blocks
+***
+### Disable Dead Mob Rendering
+***
+### Disable Dead Mob Targeting
+***
+### Disable Entity Rendering
+***
+### Disable Entity Ticking
+***
+### Disable Falling Block Entity Rendering
+***
+### Disable First Person Effect Particles
+***
+### Disable Inventory Effect Rendering
+***
+### Disable Item Switch Render Cooldown
+***
+### Disable Mob Spawner Mob Rendering
+***
+### Nausea Effect
+***
+### Disable Nether Fog
+***
+### Disable Nether Portal Sound
+***
+### Disable Observer
+***
+### Disable Offhand Rendering
+***
+### Disable Particles
+***
+### Disable Portal GUI Closing
+***
+### Disable Rain Effects
+***
+### Disable Rendering Scaffolding
+***
+### Disable Render Distance Fog
+***
+### Disable Scoreboard Rendering
+***
+### Disable Shulker Box Tooltip
+***
+### Disable Shovel Pathing
+***
+### Disable Sign GUI
+***
+### Disable Sky Darkness
+***
+### Disable Slime Block Slowdown
+***
+### Disable Status Effect HUD
+***
+### Disable Tile Entity Rendering
+***
+### Disable Tile Entity Ticking
+***
+### Disable Villager Trade Locking
+***
+### Disable Wall Unsprint
+***
+### Disable World View Bob
