@@ -204,16 +204,24 @@ The timestamp format for chat messages when the `Chat Timestamp` tweak is enable
 ### Chat Background Color
 The color of the background behind chat when the `Chat Background Color` tweak is enabled.
 
-Default `#80000000`         |  Red `#80FF0000` | Yellow `#80FFFF00`
+Default `#80000000`         |  Red `#60FF0000` | Yellow `#80FFFF00`
 :-------------------------:|:-------------------------:|:-------------------------:
 [![](https://imgur.com/2BEgGxG.png)](https://i.imgur.com/2BEgGxG.png)  |  [![](https://imgur.com/JXKkck3.png)](https://i.imgur.com/JXKkck3.png)  |  [![](https://imgur.com/bBkr22I.png)](https://i.imgur.com/bBkr22I.png)
 
 ***
 ### Flexible Block Placement Overlay Color
 The block overlay color of the block the player is looking at when using the `Flexible Block Placement` tweak.
+
+Default `#C03030F0`         |  Red `#60FF0000` 
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/ORPNncy.png)](https://i.imgur.com/ORPNncy.png)  |  [![](https://imgur.com/5UpvRzw.png)](https://i.imgur.com/5UpvRzw.png)  |
 ***
 ### Snap Aim Indicator Color
 The color of the snap aim indicator background.
+
+Default `#603030FF`         |  Red `#60FF0000` 
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/Nu8NMeU.png)](https://i.imgur.com/Nu8NMeU.png)  |  [![](https://imgur.com/3IDb81D.png)](https://i.imgur.com/3IDb81D.png)  |
 ***
 ### After Clicker Click Count
 The number of right clicks to do per place block when the `After Clicker` tweak is enabled.
