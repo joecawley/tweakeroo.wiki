@@ -1,4 +1,8 @@
 # Generic
+## Menu
+
+[![](https://imgur.com/c1mSzY2.png)](https://i.imgur.com/c1mSzY2.png) 
+
 ### Carpet Accurate Placement Protocol
 `Flexible Block Placement` and `Accurate Block Placement` will use the protocol implemented by Carpet mod.
 > [!IMPORTANT]
