@@ -203,6 +203,11 @@ The timestamp format for chat messages when the `Chat Timestamp` tweak is enable
 ***
 ### Chat Background Color
 The color of the background behind chat when the `Chat Background Color` tweak is enabled.
+
+Default `#80000000`         |  Red `#80FF0000` | Yellow `#80FFFF00`
+:-------------------------:|:-------------------------:|:-------------------------:
+[![](https://imgur.com/2BEgGxG.png)](https://i.imgur.com/2BEgGxG.png)  |  [![](https://imgur.com/JXKkck3.png)](https://i.imgur.com/JXKkck3.png)  |  [![](https://imgur.com/bBkr22I.png)](https://i.imgur.com/bBkr22I.png)
+
 ***
 ### Flexible Block Placement Overlay Color
 The block overlay color of the block the player is looking at when using the `Flexible Block Placement` tweak.
