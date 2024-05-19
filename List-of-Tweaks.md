@@ -228,6 +228,11 @@ The number of right clicks to do per place block when the `After Clicker` tweak 
 ***
 ### Block Reach Distance
 The block reach distance when using the `Block Reach Override` tweak.
+
+`10`         |  `32`
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/VTl9wiO.gif)](https://i.imgur.com/VTl9wiO.gif)  |  [![](https://imgur.com/ER6S4BR.gif)](https://i.imgur.com/ER6S4BR.gif)  |
+
 > 64 is the maximum value the sever allows.
 ***
 ### Angel Block Placement Distance
