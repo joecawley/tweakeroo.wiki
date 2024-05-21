@@ -1,5 +1,11 @@
 # Tweakaroo
-![](https://imgur.com/KVnBn7l.png)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://imgur.com/KVnBn7l.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://imgur.com/MD03tEu.png">
+  <img alt=" ">
+</picture>
+
 \
 \
 **Tweakeroo is a client-side mod which adds a variety of different "tweaks" to the game, ranging from vanilla bug-fixes to quality-of-life changes which are sure to make your Minecraft experience even more enjoyable!**
