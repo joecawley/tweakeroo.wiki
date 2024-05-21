@@ -475,20 +475,45 @@ Only allows you to place blocks in a pattern specified by `Breaking Restriction 
 Possible patterns: Plane, Layer, Face, Column, Line, Diagonal
 ***
 ### ChatBackgroundColor
+Overrides the default chat background color.
+
+> See: `Generic >> Chat Background Color` to change the background color.
 ***
 ### Chat Persistent Text
+Stores any text in the chat input field on chat closure and restores it the next time the chat is opened.
 ***
 ### Chat Timestamp
+Adds a timestamp prefix to chat messages.
+
+> See: `Generic >> Chat Time Format` to change timestamp format.
 ***
 ### Command Block Extra Fields
+Adds extra fields to the Command Block GUI for setting the Command Block name, and seeing stats results.
 ***
 ### Custom Fly Deceleration
+Changes the fly deceleration in creative and spectator mode. This allows for less "glide" when releasing the movement keys.
+
+> See: `Generic >> Fly Deceleration Factor` to edit deceleration value.
 ***
 ### Custom Inventory Screen Scale
+Uses a custom GUI scale specifically for inventory screens. Other GUI elements such as the hotbar and menus will not be scaled.
+
+> See: `Generic >> Inventory GUI Scale` to edit GUI scale value.
 ***
 ### Elytra Camera
+Allows for the player's direction to be locked while holding `Elytra Camera Keybind`. This allows you to look around while flying straight.
+
+>[!NOTE]
+> Using this tweak in third person will make the player model look quite strange.
+
 ***
 ### Entity Reach Override
+Overrides the entity reach distance. This will allow you to reach entities from up to 64 blocks away.
+
+> See: `Generic >> Entity Reach Distance` to edit reach distance.
+
+> [!WARNING]
+> This feature may not work at all on multiplayer servers or may have limited functionality.
 ***
 ### Entity Type Attack Restriction
 ***
