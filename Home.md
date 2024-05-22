@@ -41,7 +41,7 @@
 
 ## My Mods
 * <img src="https://imgur.com/iLxv003.png" alt="drawing" width="50" align="left"/> **MaLiLib**\
-[<img src="https://imgur.com/iLxv003.png" alt="drawing" height="20" align="top"/>Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
+[Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
 * <img src="https://imgur.com/VdAY60a.png" alt="drawing" width="50" align="left"/> **Litematica**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/litematica) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
