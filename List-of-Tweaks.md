@@ -748,6 +748,8 @@ Removes the particles when a block is broken.
 
 >[!NOTE]
 > This will not disable particles produced while breaking a block.
+
+> Originally from [`UsefulMod`](https://github.com/Nessiesson/UsefulMod) by Nessie
 ***
 ### Disable Double Tap Sprint
 Disables the ability to sprint by double tapping forward.
