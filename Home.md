@@ -40,16 +40,16 @@
 * [Yeets](wiki/list-of-tweaks#yeets)
 
 ## My Mods
-* **MaLiLib**\
+* <img src="https://imgur.com/iLxv003.png" alt="drawing" width="50" align="left"/> **MaLiLib**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/malilib) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
-* **Litematica**\
+* <img src="https://imgur.com/VdAY60a.png" alt="drawing" width="50" align="left"/> **Litematica**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/litematica) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
-* **MiniHUD**\
+* <img src="https://imgur.com/QH06WKP.png" alt="drawing" width="50" align="left"/> **MiniHUD**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/minihud) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
-* **Item Scroller**\
+* <img src="https://imgur.com/hHAVOVq.png" alt="drawing" width="50" align="left"/> **Item Scroller**\
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/item-scroller) | [Modrinth](https://www.modrinth.com) | [Wiki](wiki/home)
 
 <details>
