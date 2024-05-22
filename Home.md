@@ -33,8 +33,9 @@
 ***
 
 ## List of Tweaks
-* [Generic](wiki/list-of-tweaks#generic)
+* [<img src="https://imgur.com/QmtLw07.png" alt="drawing" width="100" align="middle"/>](wiki/list-of-tweaks#generic)
 * [Fixes](wiki/list-of-tweaks#fixes)
+* [Lists](wiki/list-of-tweaks#lists)
 * [Tweaks](wiki/list-of-tweaks#tweaks)
 * [Hotkeys](wiki/list-of-tweaks#hotkeys)
 * [Yeets](wiki/list-of-tweaks#yeets)
