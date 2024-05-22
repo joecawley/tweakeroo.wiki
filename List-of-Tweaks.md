@@ -726,20 +726,37 @@ Overrides the entity reach distance. This will allow you to reach entities from 
 ***
 # Yeets
 ### Disable Armor Stand Rendering
+Disables armor stand rendering.
 ***
 ### Disable Axe Stripping
+Disables the ability to strip logs with you axe.
+
+>[!NOTE]
+> This will only prevent stripping bark from logs. Waxed copper is not affected by this tweak.
 ***
 ### Disable Bat Spawning
+Disables bat spawning in singleplayer.
+
+> [!WARNING]
+> This feature may not work at all on multiplayer servers or may have limited functionality.
 ***
 ### Disable Beacon Beam Rendering
+Disables the beacon beam from rendering.
 ***
 ### Disable Block Breaking Particles
+Removes the particles when a block is broken.
+
+>[!NOTE]
+> This will not disable particles produced while breaking a block.
 ***
 ### Disable Double Tap Sprint
+Disables the ability to sprint by double tapping forward.
 ***
 ### Disable Boss Bar
+Disables the boss bar from rendering.
 ***
 ### Disable Boss Fog
+Removes the fog created from boss mobs
 ***
 ### Disable Chunk Rendering
 ***
