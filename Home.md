@@ -33,12 +33,12 @@
 ***
 
 ## List of Tweaks
-* [<img src="https://imgur.com/QmtLw07.png" alt="drawing" width="100" align="middle"/>](wiki/list-of-tweaks#generic)
-* [Fixes](wiki/list-of-tweaks#fixes)
-* [Lists](wiki/list-of-tweaks#lists)
-* [Tweaks](wiki/list-of-tweaks#tweaks)
-* [Hotkeys](wiki/list-of-tweaks#hotkeys)
-* [Yeets](wiki/list-of-tweaks#yeets)
+* [<img src="https://imgur.com/QmtLw07.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#generic)
+* [<img src="https://imgur.com/BhNV2iv.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#fixes)
+* [<img src="https://imgur.com/enZFRCi.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#lists)
+* [<img src="https://imgur.com/wqeThLe.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#tweaks)
+* [<img src="https://imgur.com/xLKmPg0.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#hotkeys)
+* [<img src="https://imgur.com/m4SsIza.png" alt="drawing" height="40" align="middle"/>](wiki/list-of-tweaks#yeets)
 
 ## My Mods
 * <img src="https://imgur.com/iLxv003.png" alt="drawing" width="50" align="left"/> **MaLiLib**\
