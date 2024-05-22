@@ -729,7 +729,7 @@ Overrides the entity reach distance. This will allow you to reach entities from 
 Disables armor stand rendering.
 ***
 ### Disable Axe Stripping
-Disables the ability to strip logs with you axe.
+Disables the ability to strip logs with you axe. Useful for
 
 >[!NOTE]
 > This will only prevent stripping bark from logs. Waxed copper is not affected by this tweak.
@@ -757,8 +757,15 @@ Disables the boss bar from rendering.
 ***
 ### Disable Boss Fog
 Removes the fog created from boss mobs
+
+Fog On `FALSE`            |  Fog Off `TRUE`
+:-------------------------:|:-------------------------:
+![](https://imgur.com/4nWBxMV.png)  |  ![](https://imgur.com/Nxv1M11.png)
+
 ***
 ### Disable Chunk Rendering
+Disables chunk re-rendering. This will make any block changes non-visible until this setting is disabled again, and the chunks are reloaded using `F3 + A` \
+This can help increase fps in places with lots of block changes happening where the block changes do not need to be seen.
 ***
 ### Disable Client Entity Updates
 ***
