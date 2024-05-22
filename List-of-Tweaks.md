@@ -21,7 +21,7 @@
 
 ***
 ### Client Placement Rotation
-Enable single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
+Allows single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
 
 <details>
 <summary>Details</summary>
