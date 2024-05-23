@@ -206,7 +206,7 @@ The timestamp format for chat messages when the `Chat Timestamp` tweak is enable
 > Uses the [Java SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
 ***
 ### Chat Background Color
-The color of the background behind chat when the `Chat Background Color` tweak is enabled.
+The color of the background behind chat when the [`Chat Background Color`](#chat-background-color-1) tweak is enabled.
 
 Default `#80000000`         |  Red `#60FF0000` | Yellow `#80FFFF00`
 :-------------------------:|:-------------------------:|:-------------------------:
