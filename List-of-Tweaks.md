@@ -634,10 +634,13 @@ Overrides the entity reach distance. This will allow you to reach entities from 
 ### Tool Switch
 ***
 ### Weapon Switch
+Automatically switches to the best weapon for the targeted entity when attacking.
 ***
 ### Y Mirror
+Enables the ability to use the `Placement Y Mirror` hotkey.
 ***
 ### Zoom
+Enables the ability to use the `Zoom` hotkey.
 ***
 ***
 ***
