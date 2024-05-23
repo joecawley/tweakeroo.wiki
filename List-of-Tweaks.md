@@ -477,7 +477,7 @@ Possible patterns: Plane, Layer, Face, Column, Line, Diagonal
 ### Chat Background Color
 Overrides the default chat background color.
 
-> See: [`Generic >> Chat Background Color`](chat-background-color) to change the background color.
+> See: [`Generic >> Chat Background Color`](#chat-background-color) to change the background color.
 ***
 ### Chat Persistent Text
 Stores any text in the chat input field on chat closure and restores it the next time the chat is opened.
