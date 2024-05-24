@@ -12,7 +12,6 @@
 
 # Configuration
 <details>
-
 <summary><h2>Generic</h2></summary>
 
   * [Carpet Accurate Placement Protocol](generic#carpet-accurate-placement-protocol)
