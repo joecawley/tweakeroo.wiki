@@ -148,6 +148,7 @@
   * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
   * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
   * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
 
 
 </details>
