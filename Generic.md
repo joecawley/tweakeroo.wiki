@@ -1,1 +1,376 @@
-.
+# Generic
+## Menu
+
+[![](https://imgur.com/c1mSzY2.png)](https://i.imgur.com/c1mSzY2.png) 
+
+### Carpet Accurate Placement Protocol
+`Flexible Block Placement` and `Accurate Block Placement` will use the protocol implemented by Carpet mod.
+> [!IMPORTANT]
+> This is required for any block rotations to work, except for blocks whose orientation is determined by the block face it is placed on (hoppers, logs etc.)
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Client Placement Rotation
+Allows single player and client side placement rotations, such as `Accurate Placement` to work in single player without Carpet mod.
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Fast Left Click Allow Tools
+Allow `Fast Left Click` to work in survival while also holding tools
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Fast Placement Remember Orientation
+`Fast Block Placement` will remember the orientation of the first block you place. Otherwise block orientation will only be remembered with `Flexible Block Placement` enabled.
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Free Camera Player Inputs
+Attack (left click) and use (right click) actions while in `Free Camera` mode are executed through the actual player.
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Free Camera Player Movement
+Movement inputs while in `Free Camera` mode will move the player instead of the camera.
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Hand Restock Pre
+Items will be restocked to the hand before the hand is empty.
+
+<details>
+<summary>Details</summary>
+
+| Description  | Value |
+| ------------- | ------------- |
+| Data Type  | `boolean`  |
+| Default Value  | `false`  |
+| Possible Values  | `true` `false`  |
+
+</details>
+
+***
+### Hangable Entity Bypass Inverse
+Inverts whether the player must be sneaking to target hangable entities (Item Frame or Painting)
+| VALUE  | RESULT |
+| ------------- | ------------- |
+| TRUE  | Sneaking will bypass the entity.  |
+| FALSE  | Sneaking will target the entity.  |
+> [!IMPORTANT]
+>Requires the `Hangable Entity Targeting Bypass` tweak to be enabled for this option to have any effect.
+***
+### Item Use Packet Check Bypass
+Bypass the distance/coordinate check added in 1.18.2.
+<details>
+
+<summary>More Info</summary>
+
+The check breaks the `Accurate Placement Protocol` and causes any blocks place with a property (e.g. rotation) to become ghost blocks.
+
+There is no need to ever disable this option.
+
+</details>
+
+***
+### Map Preview Require Shift
+Whether holding shift is required for the `Map Preview` tweak.
+***
+### Permanent Sneak Allow In GUIs
+Allows the `Permanent Sneak` tweak to work while GUIs are open.
+***
+### Placement Restriction Tied To Fast
+Whether the `Placement Restriction Mode` will toggle on/off when you toggle `Fast Placement Mode` on/off.
+***
+### Potion Warning Beneficial Only
+Whether only potions marked as "beneficial" will show warnings when about to run out.
+***
+### Remember Flexible From Click
+Whether the `Flexible Block Placement` status will be remembered from the first placed block for the duration the use key (right click) is held down.
+***
+### Shulker Display Bg Color
+Whether the `Shulker Box Preview` tooltip should match the colour of the shulker box.
+
+`False`           |  `True` (Default Box) | `True` (Orange Box)
+:-------------------------:|:-------------------------:|:-------------------------:
+[![](https://imgur.com/pMtSYPC.png)](https://i.imgur.com/viyJqow.png)  |  [![](https://imgur.com/egV0US5.png)](https://i.imgur.com/egV0US5.png)  |  [![](https://imgur.com/viyJqow.png)](https://i.imgur.com/viyJqow.png)
+
+***
+### Shulker Display Require Shift
+Whether holding shift is required for the `Shulker Box Preview` tooltip to display.
+***
+### Slot Sync Workaround
+Prevents the server from overriding the durability or stack size of items being used quickly. (e.g. `Fast Right Click`, `Fast Block Placement` tweaks.)
+***
+### Slot Sync Workaround Always
+Enables `slotSyncWorkaround` at all times, instead of only when using the `Fast Right Click` and `Fast Block Placement` tweaks. This is useful for functionality with other mods that may also quickly use items. (e.g Litematica's `Easy Place Mode`)
+***
+### Snap Aim Indicator
+Whether to render the snap aim angle indicator.
+
+<img src="https://imgur.com/F6xHOXO.png" alt="drawing" width="80%"/>
+
+***
+### Snap Aim Only Close To Angle
+`Snap Aim` will only snap to the angle value set in `snapAimStep` when the player's aim is within a specified distance.\
+This distance can be specified in `snapAimThresholdPitch` and `snapAimThresholdYaw`.
+***
+### Snap Aim Pitch Overshoot
+Whether or not to allow overshooting the pitch angle from the normal +/- 90° up to +/- 180°.
+***
+### Zoom Adjust Mouse Sensitivity
+Whether mouse sensitivity is reduced while `Zoom` is enabled and the `Zoom` hotkey is pressed.
+***
+### Block Type Break Restriction Warn
+The type of warning message to show when using the `Block Type Break Restriction` tweak.
+***
+### Breaking Restriction Mode
+The breaking restriction mode used when the `Breaking Restriction` tweak is enabled.
+***
+### Elytra Camera Indicator
+When to render the pitch angle indicator when the `Elytra Camera` tweak is enabled.
+***
+### Entity Type Attack Restriction Warn
+The type of warning message to show when using the `Entity Type Attack Restriction` tweak.
+***
+### Placement Restriction Mode
+The placement restriction mode used when the `Placement Restriction` tweak is enabled.
+***
+### Hotbar Swap Overlay Alignment
+The screen positioning of the `Hotbar Swap Overlay` tweak.
+***
+### Snap Aim Mode
+Which snap aim mode to use.
+***
+### Chat Time Format
+The timestamp format for chat messages when the `Chat Timestamp` tweak is enabled.
+> Uses the [Java SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html)
+***
+### Chat Background Color
+The color of the background behind chat when the [`Chat Background Color`](#chat-background-color-1) tweak is enabled.
+
+Default `#80000000`         |  Red `#60FF0000` | Yellow `#80FFFF00`
+:-------------------------:|:-------------------------:|:-------------------------:
+[![](https://imgur.com/2BEgGxG.png)](https://i.imgur.com/2BEgGxG.png)  |  [![](https://imgur.com/JXKkck3.png)](https://i.imgur.com/JXKkck3.png)  |  [![](https://imgur.com/bBkr22I.png)](https://i.imgur.com/bBkr22I.png)
+
+***
+### Flexible Block Placement Overlay Color
+The block overlay color of the block the player is looking at when using the `Flexible Block Placement` tweak.
+
+Default `#C03030F0`         |  Red `#60FF0000` 
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/ORPNncy.png)](https://i.imgur.com/ORPNncy.png)  |  [![](https://imgur.com/5UpvRzw.png)](https://i.imgur.com/5UpvRzw.png)  |
+***
+### Snap Aim Indicator Color
+The color of the snap aim indicator background.
+
+Default `#603030FF`         |  Red `#60FF0000` 
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/Nu8NMeU.png)](https://i.imgur.com/Nu8NMeU.png)  |  [![](https://imgur.com/3IDb81D.png)](https://i.imgur.com/3IDb81D.png)  |
+***
+### After Clicker Click Count
+The number of right clicks to do per place block when the `After Clicker` tweak is enabled.
+***
+### Block Reach Distance
+The block reach distance when using the `Block Reach Override` tweak.
+
+`10`         |  `32`
+:-------------------------:|:-------------------------:|
+[![](https://imgur.com/VTl9wiO.gif)](https://i.imgur.com/VTl9wiO.gif)  |  [![](https://imgur.com/ER6S4BR.gif)](https://i.imgur.com/ER6S4BR.gif)  |
+
+> 64 is the maximum value the sever allows.
+***
+### Angel Block Placement Distance
+The distance from the player that blocks can be placed when using the `Angel Block` tweak.
+> 5 is the maximum value the sever allows.
+***
+### Breaking Grid Size
+The grid interval size when using the `Breaking Grid` tweak.
+> [!TIP]
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+***
+### Custom Inventory GUI Scale
+The GUI scale value  used for inventory screens when `Custom Inventory Screen Scale` is enabled.
+***
+### Entity Reach Distance
+The entity reach distance when using the `Entity Reach Override` tweak.
+>`64` is the maximum value the sever allows.
+
+>[!WARNING]
+>Do no use a value `0.5 - 1` higher than the server game rules.
+***
+### Fast Block Placement Count
+The max number of block to place per game tick when using the `Fast Block Placement` tweak.
+***
+### Fast Left Click Count
+The number of left clicks per game tick when `Fast Left Click` tweak is used.
+***
+### Fast Right Click Count
+The number of right clicks per game tick when `Fast Right Click` tweak is used.
+***
+### Fill Clone Limit
+Adjusts the size limit of the `/fill` and `/clone` vanilla commands.
+> [!NOTE]
+> These values can also be changed with the vanilla gamerule `commandModificationBlockLimit`.
+***
+### Fly Deceleration Factor
+How quickly the player will stop while flying when the `Custom Fly Deceleration` tweak is enabled.
+***
+### Fly Speed Preset 1 - 4
+The fly speed for the `Fly Speed Presets 1-4` tweaks.
+***
+### Gamma Override Value
+The gamma value used when the `Gamma Override` tweak is enabled.
+***
+### Hand Restock Pre Threshold
+The stack size at which the `Hand Restock` tweak will restock if `Hand Restock Pre` is also enabled.
+***
+### Hotbar Slot Cycle Max
+The last hotbar slot used for the `Hotbar Slot Cycle` tweak. The hotbar cycle will return to slot 1 after this max slot value.
+***
+### Hotbar Slot Randomizer Max
+The last hotbar slot used for the `Hotbar Slot Randomizer` tweak. The random hotbar slot will be picked from slot 1 to this max slot value.
+***
+### Hotbar Swap Overlay Offset X
+The horizontal offset for the `Hotbar Swap Base` overlay.
+***
+### Hotbar Swap Overlay Offset Y
+The vertical offset for the `Hotbar Swap Base` overlay.
+***
+### Item Swap Durability Threshold
+The durability in uses left for the `Swap Almost Broken Tools` tweak.
+>[!NOTE]
+> If this value is set above a tool's total durability, the tool will be swapped at 5% durability.
+***
+### Map Preview Size
+The size of map previews in GUIs in pixels.
+
+Preview Size `160`            |  Preview Size `256`
+:-------------------------:|:-------------------------:
+![](https://imgur.com/ZryrCje.png)  |  ![](https://imgur.com/bQFKJ0V.png)
+
+***
+### Periodic Attack Interval
+***
+### Periodic Use Interval
+***
+### Periodic Hold Attack Duration
+***
+### Periodic Hold Attack Interval
+***
+### Periodic Hold Use Duration
+***
+### Periodic Hold Use Interval
+***
+### Placement Grid Size
+The grid interval size for the `Grid Placement Mode` tweak.
+> [!TIP]
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+***
+### Placement Limit
+The maximum number of blocks the player is able to place per right click if the `Placement Limit` tweak is enabled.
+> [!TIP]
+> Quickly adjust the value by scrolling with the mouse wheel while holding down the tweak's toggle keybind.
+***
+### Potion Warning Threshold
+The remaining duration (in ticks) of potion effects before the `Potion Warning` will show.\
+> NOTE: There are 20 ticks in 1 second.
+***
+### Render Limit Item
+Maximum number of dropped item entities rendered per frame.
+Set to `-1` to disable.
+***
+### Render Limit XP Orb
+Maximum number of XP orb entities rendered per frame.
+Set to `-1` to disable.
+***
+### Sculk Sensor Pulse Length
+The pulse length for Sculk Sensors when the `Sculk Pulse Length` tweak is enabled.
+***
+### Snap Aim Pitch Step
+The pitch angle step of `Snap Aim`.
+***
+### Snap Aim Threshold Pitch
+The pitch angle threshold in which the player's rotation will snap to using `Snap Aim`.
+***
+### Snap Aim Threshold Yaw
+The yaw angle threshold in which the player's rotation will snap to using `Snap Aim`.
+***
+### Snap Aim Yaw Step
+The yaw angle step of `Snap Aim`.
+***
+### Structure Block Max Size
+The maximum dimensions for a structure block's saved area.
+***
+### Tool Switchable Slots
+The hotbar slots that the `Tool Switch` tweak is allowed to switch tools to.
+>[!NOTE]
+>Tool Switch will still switch to tools outside of the specified slots if the correct tool is already on the hotbar.
+***
+### Tool Switch Ignored Slots
+The hotbar slots that are ignored when using the `Tool Switch` tweak. Effectively disabling the tweak when using the specified hotbar slots.
+***
+### Zoom FOV
+The FOV value used for the `Zoom` tweak.
+***
+***
+***
