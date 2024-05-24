@@ -74,6 +74,16 @@
   * [Fast Placement Item Whitelist](lists#fast-placement-item-whitelist)
   * [Fast Right Click Block Blacklist](lists#fast-right-click-block-blacklist)
   * [Fast Right Click Block Whitelist](lists#fast-right-click-block-whitelist)
+  * [Fast Right Click Blacklist](lists#fast-right-click-block-blacklist)
+  * [Fast Right Click Whitelist](lists#fast-right-click-block-whitelist)
+  * [Flat World Presets](lists#flat-world-presets)
+  * [Hand Restock List Type](lists#hand-restock-list-type)
+  * [Hand Restock Blacklist](lists#hand-restock-blacklist)
+  * [Hand Restock Whitelist](lists#hand-restock-whitelist)
+  * [Potion Warning Blacklist](lists#potion-warning-blacklist)
+  * [Potion Warning Whitelist](lists#potion-warning-whitelist)
+  * [Repair Mode Slots](lists#repair-mode-slots)
+  * [Unstacking Items(lists#unstacking-items)
 
 </details>
 <details open><summary><h2>Tweaks</h2></summary>
