@@ -1,7 +1,7 @@
 # Home
 * ### [Tweakeroo](wiki/#home)
-  * ### [My Mods](wiki/#my-mods)
-  * ### [Contact](wiki/#contact)
+  * [My Mods](wiki/#my-mods)
+  * [Contact](wiki/#contact)
 
 # Configuration
 * ### [Generic](wiki/list-of-tweaks#generic)
