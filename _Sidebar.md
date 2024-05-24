@@ -50,15 +50,11 @@
   * [After Clicker Click Count](generic#after-clicker-click-count)
 
 </details>
-<details>
-<summary><h2>Lists</h2></summary>
+<details><summary><h2>Lists</h2></summary>
 </details>
-<details>
-<summary><h2>Tweaks</h2></summary>
+<details><summary><h2>Tweaks</h2></summary>
 </details>
-<details>
-<summary><h2>Hotkeys</h2></summary>
+<details><summary><h2>Hotkeys</h2></summary>
 </details>
-<details>
-<summary><h2>Yeets</h2></summary>
+<details><summary><h2>Yeets</h2></summary>
 </details>
