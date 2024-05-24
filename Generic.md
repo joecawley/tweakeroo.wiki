@@ -1,4 +1,3 @@
-# Generic
 ## Menu
 
 [![](https://imgur.com/c1mSzY2.png)](https://i.imgur.com/c1mSzY2.png) 
