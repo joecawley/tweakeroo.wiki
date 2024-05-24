@@ -49,19 +49,19 @@
   * [Snap Aim Indicator Color](generic#snap-aim-indicator-color)
   * [After Clicker Click Count](generic#after-clicker-click-count)
 
-</details open>
-<details><summary><h2>Fixes</h2></summary>
+</details>
+<details open><summary><h2>Fixes</h2></summary>
 
   * [Elytra Fix](fixes#elytra-fix)
   * [Mac Horizontal Scroll](fixes#mac-horizontal-scroll)
   * [Ravager Client Block Break Fix](fixes#ravager-client-block-break-fix)
 
-</details open>
-<details><summary><h2>Lists</h2></summary>
-</details open>
-<details><summary><h2>Tweaks</h2></summary>
-</details open>
-<details><summary><h2>Hotkeys</h2></summary>
-</details open>
-<details><summary><h2>Yeets</h2></summary>
-</details open>
+</details>
+<details open><summary><h2>Lists</h2></summary>
+</details>
+<details open><summary><h2>Tweaks</h2></summary>
+</details>
+<details open><summary><h2>Hotkeys</h2></summary>
+</details>
+<details open><summary><h2>Yeets</h2></summary>
+</details>
