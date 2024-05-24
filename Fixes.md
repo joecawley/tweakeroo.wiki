@@ -7,6 +7,3 @@ Applies the same fix as the [HScroll](https://github.com/andyvanee/hscroll) mod 
 ***
 ### Ravager Client Block Break Fix
 Fixes Ravagers breaking blocks on the client side, preventing ghost blocks/block desyncs.
-***
-***
-***
