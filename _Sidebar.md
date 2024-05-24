@@ -47,12 +47,12 @@
   * [Snap Aim Indicator Color](generic#snap-aim-indicator-color)
   * [After Clicker Click Count](generic#after-clicker-click-count)
 
-* ### [Fixes](wiki/generic#fixes)
+* ### [Fixes](wiki/fixes)
 
-* ### [Lists](wiki/generic#lists)
+* ### [Lists](wiki/lists)
 
-* ### [Tweaks](wiki/generic#tweaks)
+* ### [Tweaks](wiki/tweaks)
 
-* ### [Hotkeys](wiki/generic#hotkeys)
+* ### [Hotkeys](wiki/hotkeys)
 
 * ### [Yeets](wiki/generic#yeets)
