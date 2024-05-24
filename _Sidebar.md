@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://imgur.com/KVnBn7l.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://imgur.com/MD03tEu.png">
+  <img alt=" ">
+</picture>
+
+
 # Home
 * ### [Tweakeroo](wiki/#home)
   * [My Mods](wiki/#my-mods)
