@@ -13,7 +13,7 @@
 # Configuration
 <details>
 
-<summary>Generic</summary>
+<summary><h2>Generic</h2></summary>
 
   * [Carpet Accurate Placement Protocol](generic#carpet-accurate-placement-protocol)
   * [Client Placement Rotation](generic#client-placement-rotation)
