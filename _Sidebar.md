@@ -51,12 +51,22 @@
 
 </details>
 
-* ### [Fixes](wiki/fixes)
+<details>
+<summary><h2>Lists</h2></summary>
 
-* ### [Lists](wiki/lists)
+</details>
 
-* ### [Tweaks](wiki/tweaks)
+<details>
+<summary><h2>Tweaks</h2></summary>
 
-* ### [Hotkeys](wiki/hotkeys)
+</details>
 
-* ### [Yeets](wiki/generic#yeets)
+<details>
+<summary><h2>Hotkeys</h2></summary>
+
+</details>
+
+<details>
+<summary><h2>Yeets</h2></summary>
+
+</details>
