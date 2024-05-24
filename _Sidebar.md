@@ -6,7 +6,7 @@
 
 
 # Home
-* ### [Tweakeroo](wiki#tweakaroo)
+* ### [Tweakeroo](#home)
   * [My Mods](wiki/#my-mods)
   * [Contact](wiki/#contact)
 
