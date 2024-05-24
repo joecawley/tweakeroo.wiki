@@ -58,6 +58,23 @@
 
 </details>
 <details open><summary><h2>Lists</h2></summary>
+
+  * [Break Restriction List Type](lists#break-restriction-list-type)
+  * [Break Restriction Blacklist ](lists#break-restriction-blacklist)
+  * [Break Restriction Whitelist](lists#break-restriction-whitelist)
+  * [Attack Restriction List Type](lists#attack-restriction-list-type)
+  * [Attack Restriction Blacklist](lists#attack-restriction-blacklist)
+  * [Attack Restriction Whitelist](lists#attack-restriction-whitelist)
+  * [Weapon Mapping](lists#weapon-mapping)
+  * [Fast Placement Item List Type](lists#fast-placement-item-list-type)
+  * [Right Click Block List Type](lists#right-click-block-list-type)
+  * [Fast Right Click List Type](lists#fast-right-click-list-type)
+  * [Position Warning List Type](lists#position-warning-list-type)
+  * [Fast Placement Item Blacklist](lists#fast-placement-item-blacklist)
+  * [Fast Placement Item Whitelist](lists#fast-placement-item-whitelist)
+  * [Fast Right Click Block Blacklist](lists#fast-right-click-block-blacklist)
+  * [Fast Right Click Block Whitelist](lists#fast-right-click-block-whitelist)
+
 </details>
 <details open><summary><h2>Tweaks</h2></summary>
 </details>
