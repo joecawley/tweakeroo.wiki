@@ -128,6 +128,28 @@
 <details open><summary><h2>Tweaks</h2></summary>
 </details>
 <details open><summary><h2>Hotkeys</h2></summary>
+
+  * [Accurate Block Placement Into](hotkeys#accurate-block-placement-into)
+  * [Accurate Block Placement Reverse](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Column](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Diagonal](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Face](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Layer](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Line](hotkeys#accurate-block-placement-into)
+  * [Breaking Restriction Mode Plane](hotkeys#accurate-block-placement-into)
+  * [Copy Sign text](hotkeys#accurate-block-placement-into)
+  * [Elytra Camera](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+  * [Flexible Block Placement Adjacent](hotkeys#accurate-block-placement-into)
+
+
 </details>
 <details open><summary><h2>Yeets</h2></summary>
 </details>
