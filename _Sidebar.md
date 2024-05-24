@@ -11,7 +11,10 @@
   * [Contact](wiki/#contact)
 
 # Configuration
-* ### [Generic](wiki/generic)
+<details>
+
+<summary>Generic</summary>
+
   * [Carpet Accurate Placement Protocol](generic#carpet-accurate-placement-protocol)
   * [Client Placement Rotation](generic#client-placement-rotation)
   * [Fast Left Click Allow Tools](generic#fast-left-click-allow-tools)
@@ -46,6 +49,8 @@
   * [Flexible Block Placement Overlay Color](generic#flexible-block-placement-overlay)
   * [Snap Aim Indicator Color](generic#snap-aim-indicator-color)
   * [After Clicker Click Count](generic#after-clicker-click-count)
+
+</details>
 
 * ### [Fixes](wiki/fixes)
 
