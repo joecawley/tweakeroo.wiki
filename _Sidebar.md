@@ -83,7 +83,7 @@
   * [Potion Warning Blacklist](lists#potion-warning-blacklist)
   * [Potion Warning Whitelist](lists#potion-warning-whitelist)
   * [Repair Mode Slots](lists#repair-mode-slots)
-  * [Unstacking Items(lists#unstacking-items)
+  * [Unstacking Items](lists#unstacking-items)
 
 </details>
 <details open><summary><h2>Tweaks</h2></summary>
