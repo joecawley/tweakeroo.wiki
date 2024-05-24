@@ -1,4 +1,4 @@
 # [Home](wiki/#home)
 
 # [Configuration](wiki/list-of-tweaks)
-  ## Generic (wiki/list-of-tweaks#Generic)
+  ## [Generic](wiki/list-of-tweaks#generic)
