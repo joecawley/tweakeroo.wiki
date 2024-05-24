@@ -3,4 +3,4 @@
 
 # Configuration
 * ## [Generic](wiki/list-of-tweaks#generic)
-  * [Tweak](list-of-tweaks#carpet-accurate-placement-protocol)
+  * [Carpet Accurate Placement Protocol](list-of-tweaks#carpet-accurate-placement-protocol)
