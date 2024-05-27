@@ -296,4 +296,4 @@ The FOV value used for the `Zoom` tweak.
 
 `Default`           |  `True` (FOV 30) | `True` (FOV 15)
 :-------------------------:|:-------------------------:|:-------------------------:
-[![](https://imgur.com/pMtSYPC.png)](https://i.imgur.com/pMtSYPC.png)  |  [![](https://imgur.com/dPnhsxR.png)](https://i.imgur.com/dPnhsxR.png)  |  [![](https://imgur.com/A21TcVC.png)](https://i.imgur.com/A21TcVC.png)
+[![](https://imgur.com/kGTu5C9.png)](https://i.imgur.com/kGTu5C9.png)  |  [![](https://imgur.com/dPnhsxR.png)](https://i.imgur.com/dPnhsxR.png)  |  [![](https://imgur.com/A21TcVC.png)](https://i.imgur.com/A21TcVC.png)
