@@ -150,7 +150,7 @@ Default `#603030FF`         |  Red `#60FF0000`
 [![](https://imgur.com/Nu8NMeU.png)](https://i.imgur.com/Nu8NMeU.png)  |  [![](https://imgur.com/3IDb81D.png)](https://i.imgur.com/3IDb81D.png)  |
 ***
 ### After Clicker Click Count
-The number of right clicks to do per place block when the `After Clicker` tweak is enabled.
+The number of right clicks to do per place block when the [`After Clicker`](tweaks#after-clicker) tweak is enabled.
 ***
 ### Block Reach Distance
 The block reach distance when using the `Block Reach Override` tweak.
