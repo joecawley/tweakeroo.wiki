@@ -12,7 +12,9 @@ Automatically right clicks on the block just placed. Useful for repeaters, to qu
 > This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled in order to function correctly.
 ***
 ### Aim Lock
-Prevents mouse inputs from changing the player's facing direction by locking the yaw and pitch rotations to the current direction the player is looking.\
+Prevents mouse inputs from changing the player's facing direction by locking the yaw and pitch rotations to the current direction the player is looking.
+\
+\
 This will still allow mouse button inputs like left and right click, as well as any other keybinds bound to additional mouse buttons.
 ***
 ### Angel Block
