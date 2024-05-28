@@ -159,7 +159,9 @@ The block reach distance when using the `Block Reach Override` tweak.
 :-------------------------:|:-------------------------:|
 [![](https://imgur.com/VTl9wiO.gif)](https://i.imgur.com/VTl9wiO.gif)  |  [![](https://imgur.com/ER6S4BR.gif)](https://i.imgur.com/ER6S4BR.gif)  |
 > The maximum value vanilla allows is 64.
-> Using any value above 6 on a server will be clamped to 6 to prevent server-client desync.
+
+> [!NOTE] 
+> On multiplayer servers, the value is clamped to 6 to prevent server-client desync.
 ***
 ### Angel Block Placement Distance
 The distance from the player that blocks can be placed when using the `Angel Block` tweak.
