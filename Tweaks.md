@@ -5,7 +5,7 @@ A simpler version of `Flexible Block Placement` (similar to the Carpet mod) basi
 ### After Clicker
 Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
 
-> The number of clicks can be adjusted at [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count)
+> [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count) Change the number of clicks performed after placing a block.
 
 > [!IMPORTANT]
 > This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled in order to function correctly.
@@ -17,7 +17,7 @@ This will still allow mouse button inputs like left and right click, as well as 
 ### Angel Block
 Allows the placement of blocks in mid-air. Only works in creative mode.
 
-> The distance blocks are placed at can be adjusted at [`Generic >> Angel Block Placement Distance`](generic#angel-block-placement-distance)
+> [`Generic >> Angel Block Placement Distance`](generic#angel-block-placement-distance) Change the distance blocks are placed at.
 
 ***
 ### Block Reach Override
