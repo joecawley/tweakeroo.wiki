@@ -5,7 +5,7 @@ A simpler version of `Flexible Block Placement` (similar to the Carpet mod) basi
 ### After Clicker
 Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
 
-> <sub>[`Generic >> After Clicker Click Count`](generic#after-clicker-click-count) Change the number of clicks performed after placing a block.</sub>
+> <sub> [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count) Change the number of clicks performed after placing a block.</sub>
 
 > [!IMPORTANT]
 > This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled in order to function correctly.
