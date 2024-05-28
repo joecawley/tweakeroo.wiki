@@ -6,6 +6,9 @@ A simpler version of `Flexible Block Placement` (similar to the Carpet mod) basi
 Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
 
 > The number of clicks can be adjusted at [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count)
+
+> [!IMPORTANT]
+> This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled.
 ***
 ### Aim Lock
 Prevents the mouse from changing the player's facing direction by locks the yaw and pitch rotations to the current direction the player is looking.
