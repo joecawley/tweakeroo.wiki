@@ -153,7 +153,7 @@ Default `#603030FF`         |  Red `#60FF0000`
 The number of right clicks to do per place block when the [`After Clicker`](tweaks#after-clicker) tweak is enabled.
 ***
 ### Block Reach Distance
-The block reach distance when using the `Block Reach Override` tweak.
+The block reach distance when using the [`Block Reach Override`](tweaks#block-reach-override) tweak.
 
 `10`         |  `32`
 :-------------------------:|:-------------------------:|
