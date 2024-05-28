@@ -21,14 +21,16 @@ Allows the placement of blocks in mid-air. Only works in creative mode.
 
 ***
 ### Block Reach Override
-Overrides the player's block placement reach distance with the one set in `Generic >> blockReachDistance`. 
+Overrides the max distance the player can place or break blocks at.
+> [`Generic >> Block Reach Distance`](generic#block-reach-distance) Change the reach distance.
+
 > [!WARNING]
 > This feature may not work at all on multiplayer servers or may have limited functionality.
 ***
 ### Block Type Break Restriction
-Restricts which blocks you are able to break.\
-\
-**SEE:** [`blockBreakRestriction`](#fixes) config in the `Lists` menu to edit which blocks are restricted.
+Restricts which blocks you are able to break.
+
+> [`Lists >> Block Break Restriction`](lists#block-break-restriction) Add or remove which blocks are restricted.
 ***
 ### Breaking Grid
 Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
