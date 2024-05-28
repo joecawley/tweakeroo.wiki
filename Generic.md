@@ -181,7 +181,7 @@ The entity reach distance when using the `Entity Reach Override` tweak.
 > The maximum value vanilla allows is `64`.
 
 > [!NOTE] 
-> On multiplayer servers, the value is clamped to a max value of `5.5` (default) unless the server's default values are modified. This is done to prevent server-client desyncs.\
+> On multiplayer servers, the value is clamped to a max value of `4.0` (default) unless the server's default values are modified. This is done to prevent server-client desyncs.\
 This will increase the player's reach by `1` from the vanilla value.
 ***
 ### Fast Block Placement Count
