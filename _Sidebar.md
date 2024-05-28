@@ -129,6 +129,7 @@
 </details>
 <details open><summary><h2>Tweaks</h2></summary>
 
+  * [Accurate Block Placement](tweaks#accurate-block-placement)
   * [After Clicker](tweaks#after-clicker)
   * [Aim Lock](tweaks#aim-lock)
   * [Angel Block](tweaks#angel-block)
