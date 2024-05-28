@@ -16,6 +16,9 @@ This will still allow mouse button inputs like left and right click, as well as 
 ***
 ### Angel Block
 Allows the placement of blocks in mid-air. Only works in creative mode.
+
+> The distance blocks are placed at can be adjusted at [`Generic >> Angel Block Placement Distance`](generic#angel-block-placement-distance)
+
 ***
 ### Block Reach Override
 Overrides the player's block placement reach distance with the one set in `Generic >> blockReachDistance`. 
