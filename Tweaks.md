@@ -20,6 +20,8 @@ This will still allow mouse button inputs like left and right click, as well as 
 ### Angel Block
 Allows the placement of blocks in mid-air. Only works in creative mode.
 
+<img src="https://imgur.com/U22upgP.gif" alt="drawing" width="80%"/>
+
 > [`Generic >> Angel Block Placement Distance`](generic#angel-block-placement-distance) Change the distance blocks are placed at.
 
 ***
