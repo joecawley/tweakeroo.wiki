@@ -90,7 +90,8 @@
   * [Tool Switch Ignored Slots](generic#tool-switch-ignored-slots)
   * [Zoom FOV](generic#zoom-fov)
 
-</details><details open><summary><h2>Fixes</h2></summary>
+</details>
+<details open><summary><h2>Fixes</h2></summary>
 
   * [Elytra Fix](fixes#elytra-fix)
   * [Mac Horizontal Scroll](fixes#mac-horizontal-scroll)
