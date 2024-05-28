@@ -1,4 +1,4 @@
-# Tweakaroo
+# Tweakeroo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://imgur.com/KVnBn7l.png">
