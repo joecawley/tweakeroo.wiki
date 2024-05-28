@@ -40,8 +40,11 @@ Overrides the max distance the player can place or break blocks at.
 ### Block Type Break Restriction
 Restricts which blocks you are able to break.
 
+<img src="https://imgur.com/XGlCONq.gif" alt="drawing" width="100%"/>
+
 > Related:
 > <sub>[`Lists >> Block Break Restriction`](lists#block-break-restriction) Add or remove which blocks are restricted.</sub>
+> <sub>[`Generic >> Block Type Break Restriction Warn`](generic#block-type-break-restriction-warn) The type of warning message to show when a block is prevented from breaking.
 ***
 ### Breaking Grid
 Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
