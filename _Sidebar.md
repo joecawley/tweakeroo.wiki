@@ -7,6 +7,8 @@
 
 # Home
 * ### [Tweakeroo](home#tweakaroo)
+  * [List of Tweaks](wiki/#list-of-tweaks)
+  * [Installation](wiki/#installation)
   * [My Mods](wiki/#my-mods)
   * [Contact](wiki/#contact)
 
