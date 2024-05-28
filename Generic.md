@@ -161,7 +161,8 @@ The block reach distance when using the [`Block Reach Override`](tweaks#block-re
 > The maximum value vanilla allows is 64.
 
 > [!NOTE] 
-> On multiplayer servers, the value is clamped to 6 to prevent server-client desync.
+> On multiplayer servers, the value is clamped to a max value of `5.5` (default) unless the server's default values are modified. This is done to prevent server-client desyncs.\
+This will increase the player's reach by `1` from the vanilla value.
 ***
 ### Angel Block Placement Distance
 The distance from the player that blocks can be placed when using the `Angel Block` tweak.
@@ -177,10 +178,11 @@ The GUI scale value  used for inventory screens when `Custom Inventory Screen Sc
 ***
 ### Entity Reach Distance
 The entity reach distance when using the `Entity Reach Override` tweak.
->`64` is the maximum value the sever allows.
+> The maximum value vanilla allows is `64`.
 
->[!WARNING]
->Do no use a value `0.5 - 1` higher than the server game rules.
+> [!NOTE] 
+> On multiplayer servers, the value is clamped to a max value of `5.5` (default) unless the server's default values are modified. This is done to prevent server-client desyncs.\
+This will increase the player's reach by `1` from the vanilla value.
 ***
 ### Fast Block Placement Count
 The max number of block to place per game tick when using the `Fast Block Placement` tweak.
