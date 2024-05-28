@@ -172,7 +172,6 @@
 
 </details>
 <details open><summary><h2>Yeets</h2></summary>
-</details>
 
   * [Disable Armor Stand Rendering](yeets#placement-restriction-mode)
   * [Disable Axe Stripping](yeets#placement-restriction-mode)
@@ -219,3 +218,5 @@
   * [Disable Villager Trade Locking](yeets#placement-restriction-mode)
   * [Disable Wall Unsprint](yeets#placement-restriction-mode)
   * [Disable World View Bob](yeets#placement-restriction-mode)
+
+</details>
