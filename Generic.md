@@ -177,7 +177,7 @@ The grid interval size when using the `Breaking Grid` tweak.
 The GUI scale value  used for inventory screens when `Custom Inventory Screen Scale` is enabled.
 ***
 ### Entity Reach Distance
-The entity reach distance when using the `Entity Reach Override` tweak.
+The entity reach distance when using the [`Entity Reach Override`](tweaks#entity-reach-override) tweak.
 > The maximum value vanilla allows is `64`.
 
 > [!NOTE] 
