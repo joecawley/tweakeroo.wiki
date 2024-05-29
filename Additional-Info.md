@@ -2,7 +2,7 @@
 
 ## Plane
 
-Allows block to be placed on a plane created off the block side that was clicked on. Only blocks on this plane can be placed.\
+Allows block to be placed on a plane created off the block side that was clicked on.\
 \
 Useful for building walls along a vertical plane.
 
@@ -26,7 +26,7 @@ Similar to `Line` restriction, but only allows placement in one axis.
 
 Allows blocks to be placed along any axis from the block side the was clicked on.\
 \
-Similar to `Column` restriction, but allows placement in any axis.
+Similar to `Plane` restriction, but only allows placement in axis' relative to the block clicked on.
 
 <img src="https://imgur.com/r1Q2SDL.gif" alt="drawing" width="100%"/>
 
