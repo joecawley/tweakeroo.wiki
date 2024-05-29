@@ -63,7 +63,7 @@ Possible patterns:
 * Line
 * Diagonal
 
-SEE: [`Additional Info >> Placement Restriction`](additional-info#placement-restriction) for explanations of the possible patterns.
+SEE: [`Additional Info >> Placement Restriction`](additional-info#placement-restrictions) for explanations of the possible patterns.
 ***
 ### Chat Background Color
 Overrides the default chat background color.
