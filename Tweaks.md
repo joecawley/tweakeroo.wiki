@@ -49,12 +49,13 @@ Restricts which blocks you are able to break.
 > <sub>[`Generic >> Block Type Break Restriction Warn`](generic#block-type-break-restriction-warn) The type of warning message to show when a block is prevented from breaking.</sub>
 ***
 ### Breaking Grid
-Restricts the ability to break blocks to a grid pattern. Grid size is configurable.
+Restricts the ability to break blocks to a grid pattern, starting at the first block broken. This tweak will only work while holding down left click.
 
+The example in the gif is using the default grid size of `3`.
 <img src="https://imgur.com/m1BByG5.gif" alt="drawing" width="100%"/>
 
-\
-**SEE:** [`breakingGridSize`](#fixes) config in the `Generic` menu to edit the grid size.
+> Related:\
+> <sub>[`Generic >> Breaking Grid Size`](generic#breaking-grid-size) Edit the grid size.</sub>
 ***
 ### Breaking Restriction
 Only allows you to place blocks in a pattern specified by [`Breaking Restriction Mode`](generic#breaking-restriction-mode).\
