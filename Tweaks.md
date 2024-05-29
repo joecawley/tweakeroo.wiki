@@ -54,8 +54,16 @@ Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
 **SEE:** [`breakingGridSize`](#fixes) config in the `Generic` menu to edit the grid size.
 ***
 ### Breaking Restriction
-Only allows you to place blocks in a pattern specified by `Breaking Restriction Mode`.\
-Possible patterns: Plane, Layer, Face, Column, Line, Diagonal
+Only allows you to place blocks in a pattern specified by [`Breaking Restriction Mode`](generic#breaking-restriction-mode).\
+Possible patterns: 
+* Plane
+* Layer
+* Face 
+* Column
+* Line
+* Diagonal
+
+SEE: [`Additional Info >> Placement Restriction`](additional-info#placement-restriction) for explanations of the possible patterns.
 ***
 ### Chat Background Color
 Overrides the default chat background color.
