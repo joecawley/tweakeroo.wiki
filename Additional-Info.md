@@ -36,7 +36,6 @@ Allows blocks to be placed diagonally from the origin block. The first block pla
 
 > The gif is just a representation of this placement mode.
 > The example in the gif would not be possible to build as it would require placing blocks against air.
-> Diagonal placement mode requires a surface to place the blocks against
 
 <img src="https://imgur.com/hNaCZcN.gif" alt="drawing" width="100%"/>
 
