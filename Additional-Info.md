@@ -6,7 +6,7 @@ A plane is created off of the block side that was clicked on. Only blocks on thi
 \
 Useful for building walls along a vertical plane.
 
-<img src=" " alt="drawing" width="100%"/>
+<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
 
 ## Face
 
