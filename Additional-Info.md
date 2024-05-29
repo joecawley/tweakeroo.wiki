@@ -12,7 +12,7 @@ Useful for building walls along a vertical plane.
 
 Allows blocks to be placed against any block as long as you are targeting the same block face as the block that was clicked on.
 
-<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
+<img src="https://imgur.com/da1tZxj.gif" alt="drawing" width="100%"/>
 
 ## Column
 
