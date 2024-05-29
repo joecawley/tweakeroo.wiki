@@ -24,7 +24,7 @@ Similar to `Line` restriction, but only allows placement in one axis.
 
 ## Line
 
-Allows blocks to be placed along any axis from the block side the was clicked on.\
+Allows blocks to be placed along any axis from the block side that was clicked on.\
 \
 Similar to `Plane` restriction, but only allows placement in axis' relative to the block clicked on.
 
@@ -41,8 +41,8 @@ Allows blocks to be placed diagonally from the origin block. The first block pla
 
 ## Layer
 
-Allows block to be placed on a single Y-axis base on the origin click.
+Allows block to be placed on a single Y-axis based on the origin click.
 
-<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
+<img src="https://imgur.com/oEgNLS6.gif" alt="drawing" width="100%"/>
 
 ***
