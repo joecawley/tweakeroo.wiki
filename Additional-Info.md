@@ -16,9 +16,9 @@ Allows blocks to be placed against any block as long as you are targeting the sa
 
 ## Column
 
-Allows blocks to be placed along a single axis as long as you are targeting the same block face as the origin click.\
+Allows blocks to be placed along a single axis from the block side that was clicked on.\
 \
-Similar to `Line` restriction, but only allows placement in one direction.
+Similar to `Line` restriction, but only allows placement in one axis.
 
 <img src="https://imgur.com/1RiwyJH.gif" alt="drawing" width="100%"/>
 
