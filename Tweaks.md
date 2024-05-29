@@ -11,7 +11,7 @@ Automatically right clicks on the block just placed. Useful for repeaters, to qu
 > <sub> [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count) Change the number of clicks performed after placing a block.</sub>
 
 > [!IMPORTANT]
-> <sub> This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled in order to function correctly. </sub>
+> This feature also requires the [`Accurate Block Placement`](tweaks#accurate-block-placement) tweak to be enabled in order to function correctly.
 ***
 ### Aim Lock
 Prevents mouse inputs from changing the player's facing direction by locking the yaw and pitch rotations to the current direction the player is looking.
