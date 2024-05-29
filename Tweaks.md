@@ -49,7 +49,10 @@ Restricts which blocks you are able to break.
 > <sub>[`Generic >> Block Type Break Restriction Warn`](generic#block-type-break-restriction-warn) The type of warning message to show when a block is prevented from breaking.</sub>
 ***
 ### Breaking Grid
-Restricts breaking blocks to those in a grid pattern. Grid size is configurable.
+Restricts the ability to break blocks to a grid pattern. Grid size is configurable.
+
+<img src="https://imgur.com/m1BByG5.gif" alt="drawing" width="100%"/>
+
 \
 **SEE:** [`breakingGridSize`](#fixes) config in the `Generic` menu to edit the grid size.
 ***
