@@ -5,7 +5,7 @@ A simpler version of [`Flexible Block Placement`](tweaks#flexible-block-placemen
 ### After Clicker
 Automatically right clicks on the block just placed. Useful for repeaters, to quickly set the delay after placing.
 
-<img src="https://imgur.com/rF5RcVW.gif" alt="drawing" width="100%"/>
+<img src="https://imgur.com/qoCw2xB.gif" alt="drawing" width="100%"/>
 
 > Related:\
 > <sub> [`Generic >> After Clicker Click Count`](generic#after-clicker-click-count) Change the number of clicks performed after placing a block.</sub>
