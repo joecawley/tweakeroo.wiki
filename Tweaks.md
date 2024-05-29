@@ -67,12 +67,14 @@ Possible patterns:
 * Line
 * Diagonal
 
-SEE: [`Additional Info >> Placement Restriction`](additional-info#placement-restrictions) for explanations of the possible patterns.
+> Related:
+> <sub>[`Additional Info >> Placement Restriction`](additional-info#placement-restrictions) for explanations of the possible patterns.</sub>
 ***
 ### Chat Background Color
 Overrides the default chat background color.
 
-> See: [`Generic >> Chat Background Color`](#chat-background-color) to change the background color.
+> Related:\
+> <sub> [`Generic >> Chat Background Color`](generic#chat-background-color) Change the chat background color. </sub>
 ***
 ### Chat Persistent Text
 Stores any text in the chat input field on chat closure and restores it the next time the chat is opened.
@@ -80,7 +82,8 @@ Stores any text in the chat input field on chat closure and restores it the next
 ### Chat Timestamp
 Adds a timestamp prefix to chat messages.
 
-> See: `Generic >> Chat Time Format` to change timestamp format.
+> Related:\
+> <sub> [`Generic >> Chat Time Format`](generic#chat-time-format) Change the timestamp format.</sub>
 ***
 ### Command Block Extra Fields
 Adds extra fields to the Command Block GUI for setting the Command Block name, and seeing stats results.
@@ -88,12 +91,14 @@ Adds extra fields to the Command Block GUI for setting the Command Block name, a
 ### Custom Fly Deceleration
 Changes the fly deceleration in creative and spectator mode. This allows for less "glide" when releasing the movement keys.
 
-> See: `Generic >> Fly Deceleration Factor` to edit deceleration value.
+> Related:\
+> <sub> [`Generic >> Fly Deceleration Factor`](generic#fly-deceleration-factor) Change the deceleration value.</sub>
 ***
 ### Custom Inventory Screen Scale
 Uses a custom GUI scale specifically for inventory screens. Other GUI elements such as the hotbar and menus will not be scaled.
 
-> See: `Generic >> Inventory GUI Scale` to edit GUI scale value.
+> Related:\
+> <sub> [`Generic >> Inventory GUI Scale`](generic#inventory-gui-scale) Change the GUI scale value.</sub>
 ***
 ### Elytra Camera
 Allows for the player's direction to be locked while holding `Elytra Camera Keybind`. This allows you to look around while flying straight.
@@ -101,28 +106,51 @@ Allows for the player's direction to be locked while holding `Elytra Camera Keyb
 >[!NOTE]
 > Using this tweak in third person will make the player model look quite strange.
 
+> Related:\
+> <sub> [`Hotkeys >> Elytra Camera`](hotkeys#elytra-camera) </sub>
 ***
 ### Entity Reach Override
 Overrides the entity reach distance. This will allow you to reach entities from up to 64 blocks away.
 
-> See: `Generic >> Entity Reach Distance` to edit reach distance.
+
+> Related:\
+> <sub> [`Generic >> Entity Reach Distance`](generic#entity-reach-distance) Change the entity reach distance</sub>
 
 > [!WARNING]
 > This feature may not work at all on multiplayer servers or may have limited functionality.
 ***
 ### Entity Type Attack Restriction
+Restricts which entities you are able to attack.
+
+<img src=" " alt="drawing" width="100%"/>
+
+> Related:\
+> <sub>[`Lists >> Entity Attack Restriction`](lists#entity-type-attack-restriction-blacklist) Add or remove which blocks are restricted.</sub>\
+> <sub>[`Generic >> Entity Type Attack Restriction Warn`](generic#entity-type-attack-restriction-warn) The type of warning message to show when an entity is prevented from being attacked.</sub>
 ***
 ### Empty Shulker Boxes Stack
+Allows empty shulker boxes to stack up to 64.\
+\
+On multiplayer servers, this will cause server-client desyncs unless the server has support from a mod which does the same thing.\
+\
+On singleplayer, this will change shulker box based system behavior.
 ***
 ### Empty Shulker Boxes Stack On Ground
+Allows empty shulker boxes to stack as items on the ground up to 64.
 ***
 ### Explosion Reduced Particles
+All explosions using `EXPLOSION_LARGE` or `EXPLOSION_HUGE` particles will instead use the `EXPLOSION_NORMAL` particle.
 ***
 ### F3 Cursor
+Renders the F3 debug crosshair cursor at all times rather than just when the F3 screen is active.
 ***
 ### Fake Sneaking
+Prevents the player from falling off the edge of blocks when walking or sprinting.
 ***
 ### Fake Sneak Placement
+Allows block to be placed against blocks that have a 'use' action without having to sneak. For example: placing a block on the face of a chest without the chest GUI opening.\
+\
+If there is no room for a block to be placed adjacent to the clicked face, the behavior will revert to default.
 ***
 ### Fast Block Placement
 ***
