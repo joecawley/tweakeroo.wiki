@@ -20,7 +20,7 @@ Allows blocks to be placed along a single axis as long as you are targeting the 
 \
 Similar to `Line` restriction, but only allows placement in one direction.
 
-<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
+<img src="https://imgur.com/1RiwyJH.gif" alt="drawing" width="100%"/>
 
 ## Line
 
