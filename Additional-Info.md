@@ -24,11 +24,11 @@ Similar to `Line` restriction, but only allows placement in one axis.
 
 ## Line
 
-Allows blocks to be placed along a single axis. This can be the either the same face or opposite face as the origin click.\
+Allows blocks to be placed along any axis from the block side the was clicked on.\
 \
-Similar to `Column` restriction, but allows placement in any direction.
+Similar to `Column` restriction, but allows placement in any axis.
 
-<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
+<img src="https://imgur.com/r1Q2SDL.gif" alt="drawing" width="100%"/>
 
 ## Diagonal
 
