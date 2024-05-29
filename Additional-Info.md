@@ -32,9 +32,13 @@ Similar to `Plane` restriction, but only allows placement in axis' relative to t
 
 ## Diagonal
 
-Allows blocks to be placed diagonally from the origin click along any axis.
+Allows blocks to be placed diagonally from the origin block. The first block placed becomes the origin block. This mode will only place blocks diagonally from the edge of a block and not from the corner.
 
-<img src="https://imgur.com/Ej8H6VV.gif" alt="drawing" width="100%"/>
+> The gif is just a representation of this placement mode.
+> The example in the gif would not be possible to build as it would require placing blocks against air.
+> Diagonal placement mode requires a surface to place the blocks against
+
+<img src="https://imgur.com/hNaCZcN.gif" alt="drawing" width="100%"/>
 
 ## Layer
 
