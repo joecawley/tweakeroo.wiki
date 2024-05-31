@@ -59,7 +59,7 @@ The example in the gif is using the default grid size of `3`.
 > <sub>[`Generic >> Breaking Grid Size`](generic#breaking-grid-size) Edit the grid size.</sub>
 ***
 ### Breaking Restriction
-Only allows you to place blocks in a pattern specified by [`Breaking Restriction Mode`](generic#breaking-restriction-mode).\
+Only allows you to place blocks in a pattern specified by [`Generic >> Breaking Restriction Mode`](generic#breaking-restriction-mode).\
 Possible patterns: 
 * Plane
 * Layer
