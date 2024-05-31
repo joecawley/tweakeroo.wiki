@@ -33,7 +33,7 @@
 ***
 
 ## List of Tweaks
-[<img src="https://imgur.com/QmtLw07.png" alt="drawing" height="40" align="middle"/>](wiki#generic) [<img src="https://imgur.com/BhNV2iv.png" alt="drawing" height="40" align="middle"/>](wiki#fixes) [<img src="https://imgur.com/enZFRCi.png" alt="drawing" height="40" align="middle"/>](wiki#lists) [<img src="https://imgur.com/wqeThLe.png" alt="drawing" height="40" align="middle"/>](wiki#tweaks) [<img src="https://imgur.com/xLKmPg0.png" alt="drawing" height="40" align="middle"/>](wiki#hotkeys) [<img src="https://imgur.com/m4SsIza.png" alt="drawing" height="40" align="middle"/>](wiki#yeets)
+[<img src="https://imgur.com/QmtLw07.png" alt="drawing" height="40" align="middle"/>](generic) [<img src="https://imgur.com/BhNV2iv.png" alt="drawing" height="40" align="middle"/>](fixes) [<img src="https://imgur.com/enZFRCi.png" alt="drawing" height="40" align="middle"/>](lists) [<img src="https://imgur.com/wqeThLe.png" alt="drawing" height="40" align="middle"/>](tweaks) [<img src="https://imgur.com/xLKmPg0.png" alt="drawing" height="40" align="middle"/>](hotkeys) [<img src="https://imgur.com/m4SsIza.png" alt="drawing" height="40" align="middle"/>](yeets)
 
 ## My Mods
 * <img src="https://imgur.com/iLxv003.png" alt="drawing" width="50" align="left"/> **MaLiLib**\
