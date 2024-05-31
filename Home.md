@@ -1,8 +1,8 @@
 # Tweakeroo
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://imgur.com/KVnBn7l.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://imgur.com/MD03tEu.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://imgur.com/UnY7eSP.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://imgur.com/oVUi20b.png">
   <img alt=" ">
 </picture>
 
