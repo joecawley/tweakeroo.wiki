@@ -64,6 +64,7 @@ If you encounter bugs, try to update all the mods you have installed from the de
 (There are at times changes in malilib or the mods that require both of them to be updated at the same time!)
 
 </details>
+
 ***
 
 
