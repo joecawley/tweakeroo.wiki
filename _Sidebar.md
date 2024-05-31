@@ -7,10 +7,10 @@
 
 # Home
 * ### [Tweakeroo](home#tweakaroo)
-  * [List of Tweaks](wiki/#list-of-tweaks)
-  * [Installation](wiki/#installation)
-  * [My Mods](wiki/#my-mods)
-  * [Contact](wiki/#contact)
+  * [List of Tweaks](home/#configuration)
+  * [Installation](home/#installation)
+  * [My Mods](home/#my-mods)
+  * [Contact](home/#contact)
 
 # Configuration
 <details open>
