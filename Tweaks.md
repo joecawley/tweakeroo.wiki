@@ -88,6 +88,8 @@ Adds a timestamp prefix to chat messages.
 ***
 ### Command Block Extra Fields
 Adds extra fields to the Command Block GUI for setting the Command Block name, and seeing stats results.
+[(https://imgur.com/c1mSzY2.png)](https://i.imgur.com/c1mSzY2.png) 
+
 ***
 ### Custom Fly Deceleration
 Changes the fly deceleration in creative and spectator mode. This allows for less "glide" when releasing the movement keys.
