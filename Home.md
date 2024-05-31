@@ -32,8 +32,12 @@
 ></details>
 ***
 
+
 ## Configuration
 [<img src="https://imgur.com/QmtLw07.png" alt="drawing" height="40" align="middle"/>](generic) [<img src="https://imgur.com/BhNV2iv.png" alt="drawing" height="40" align="middle"/>](fixes) [<img src="https://imgur.com/enZFRCi.png" alt="drawing" height="40" align="middle"/>](lists) [<img src="https://imgur.com/wqeThLe.png" alt="drawing" height="40" align="middle"/>](tweaks) [<img src="https://imgur.com/xLKmPg0.png" alt="drawing" height="40" align="middle"/>](hotkeys) [<img src="https://imgur.com/m4SsIza.png" alt="drawing" height="40" align="middle"/>](yeets)
+
+***
+
 
 ## My Mods
 * <img src="https://imgur.com/iLxv003.png" alt="drawing" width="50" align="left"/> **MaLiLib**\
@@ -60,6 +64,8 @@ If you encounter bugs, try to update all the mods you have installed from the de
 (There are at times changes in malilib or the mods that require both of them to be updated at the same time!)
 
 </details>
+***
+
 
 ## Contact
 If you have questions or need help, the best and fastest way to get answers is on my [Discord Server](https://discord.com/invite/2FgywHj).
